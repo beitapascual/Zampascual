@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Las recetas de nuestra familia, con ingredientes ajustables y preparación paso a paso.">
+  <title>Recetario familiar</title>
+  <link rel="icon" href="./assets/images/olla.svg">
+  <link rel="preload" href="./assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./assets/css/site.css">
+  <script type="module" src="./assets/js/home.mjs"></script>
+</head>
+<body>
+  <header id="header"></header>
+  <main id="contenido">
+    <div class="hero">
+      <picture>
+        <source media="(max-width: 700px)" srcset="./assets/images/portada-movil.webp">
+        <img src="./assets/images/portada.webp" fetchpriority="high" alt="">
+      </picture>
+      <div class="wrap">
+        <h1 id="title"></h1>
+        <p><span id="subtitle"></span>
+          <svg viewBox="0 0 42 39" fill="none" aria-hidden="true"><path d="M22 35C15 26 1 17 4 9 7 1 16 6 20 17 22 6 31-2 36 4 44 14 29 26 22 35Z" stroke="currentColor" stroke-width="2.7" stroke-linejoin="round"/></svg>
+        </p>
+      </div>
+    </div>
+    <section class="wrap collection" aria-labelledby="heading">
+      <div class="toolbar">
+        <div class="heading-group"><h2 id="heading">Nuestras recetas</h2><span id="counter" role="status"></span></div>
+        <label class="search">
+          <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg>
+          <input id="search" type="search" aria-label="Buscar por nombre, ingrediente o etiqueta" placeholder="Buscar recetas, ingredientes o etiquetas…">
+        </label>
+      </div>
+      <div id="filters" role="group" aria-label="Filtrar por categoría"></div>
+      <div id="results"></div>
+    </section>
+  </main>
+  <noscript>Activa JavaScript para consultar las recetas.</noscript>
+  <footer id="footer"></footer>
+</body>
+</html>

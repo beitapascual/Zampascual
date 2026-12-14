@@ -1,0 +1,48 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { validate } from '../scripts/index.mjs';
+import { categories, units } from '../assets/js/config.mjs';
+import { matches, quantity, instructions, summary, duration } from '../assets/js/model.mjs';
+
+function example() {
+  const recipe = JSON.parse(readFileSync(new URL('../data/plantilla.json', import.meta.url)));
+  return { ...recipe, id: 'muestra', slug: 'muestra', nombre: 'Prueba áéíóú', fecha: '2026-01-01',
+    etiquetas: ['búsqueda'], categorias: ['Postre', 'Almuerzo'] };
+}
+
+test('Plantilla, categorías y búsqueda combinada sin tildes', () => {
+  const r = example();
+  validate(r, 'muestra.json');
+  const card = summary(r);
+  for (const c of categories) {
+    assert.equal(matches(card, c, ''), r.categorias.includes(c));
+  }
+  assert.ok(matches(card, '', '  AEIOU busqueda ingrediente '));
+  assert.ok(!matches(card, '', 'inexistente'));
+  assert.equal(duration(90), '1 h 30 min');
+});
+
+test('Cantidades y referencias a ingredientes para 1, 2, 3 y 4 personas', () => {
+  const item = { cantidad: 0.5, unidad: 'cucharada' };
+  const people = [1, 2, 3, 4];
+  assert.deepEqual(people.map(n => quantity(item, n)),
+    ['½ cucharada', '1 cucharada', '1 ½ cucharadas', '2 cucharadas']);
+  item.excepciones = { 3: 2, 4: 2.5 };
+  item.fijo = true;
+  const items = new Map([['prueba', item]]);
+  assert.deepEqual(people.map(n => instructions('Usar {prueba}', items, n)),
+    ['Usar ½ cucharada', 'Usar ½ cucharada', 'Usar 2 cucharadas', 'Usar 2 ½ cucharadas']);
+  for (const [unidad, plural] of Object.entries(units)) {
+    assert.equal(quantity({ cantidad: 1, unidad }, 4), unidad === 'al gusto' ? unidad : '4 ' + plural);
+  }
+  assert.equal(quantity({ cantidad: 0.125, unidad: 'kg' }, 3), '0,375 kg');
+});
+
+test('Se rechazan errores antes de generar el índice', () => {
+  for (const changes of [{ slug: '../error' }, { comensales: 2 }, { categorias: ['Otra'] },
+    { fecha: '2026-02-31' }, { pasos: [{ texto: '{no-existe}' }] }, { nutricion: { energia: -2 } },
+    { ingredientes: [] }, { imagen: 'https://example.org/foto.jpg' }]) {
+    assert.throws(() => validate({ ...example(), ...changes }, 'muestra.json'));
+  }
+});

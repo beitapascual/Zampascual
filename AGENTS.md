@@ -1,0 +1,15 @@
+# Mantenimiento de El Recetario de los Zampascual
+
+La familia entrega recetas en lenguaje natural. Gestiona todo el proceso desde el repositorio. La interfaz se mantiene en español y la web es estática. Los visitantes no pueden editar recetas. Las favoritas son locales.
+
+## Al recibir una receta
+
+1. Revisa `README.md`, `data/plantilla.json`, el índice y las recetas existentes. Comprueba el estado de Git y respeta los cambios ajenos. Trabaja sobre el código fuente de `main`, nunca directamente sobre las ramas de respaldo ni sobre los archivos generados de Pages.
+2. Identifica si es un alta o una corrección. Edita el JSON existente cuando corresponda. Conserva su id, slug y fecha original salvo petición explícita. Evita duplicados. Para un alta, crea `data/recipes/<slug>.json` con id y slug únicos y la fecha de incorporación.
+3. Transcribe únicamente los datos proporcionados. No inventes ingredientes, cantidades, instrucciones, tiempos, valores nutricionales ni alérgenos. Si faltan datos esenciales, pregunta por ellos. Los nutrientes desconocidos quedan en null y los apartados opcionales sin datos quedan vacíos. Nunca uses un cero como sustituto de un valor desconocido.
+4. Registra las cantidades para **una persona**. Para ingredientes no lineales usa `fijo`, `excepciones` o `al gusto` según las indicaciones recibidas. No escribas cantidades estáticas que contradigan el selector. Incluye referencias `{id-del-ingrediente}` en el texto de los pasos. La nutrición siempre es por persona.
+5. Guarda las fotos proporcionadas en `assets/images/recipes/` con nombres descriptivos. Optimiza el peso y elimina metadatos de ubicación de las copias públicas. Si la foto no está disponible usa `imagen: null` para activar la ilustración local. No enlaces archivos externos.
+6. Si se solicita retirar una receta, elimina solo su JSON y los recursos que hayan quedado sin uso. No modifiques otras recetas ni el diseño para una operación de contenido.
+7. Ejecuta `node scripts/index.mjs`, `node scripts/index.mjs --check` y `node --test`. Corrige los errores antes de entregar. Revisa el diff, incluidos los nuevos archivos. No mantengas el índice manualmente. Nunca publiques la plantilla ni datos ficticios.
+8. Sirve la web por HTTP y verifica en escritorio y móvil la tarjeta, el contador, los filtros pertinentes, el buscador por nombre, ingredientes y etiquetas y la URL directa. Verifica los cálculos para 1, 2, 3 y 4 personas, el inicio en 2, las excepciones, las cantidades de los pasos, las casillas y la constancia de la nutrición. Prueba la foto o su sustituto. Si hace falta simular datos, utiliza una copia temporal fuera del catálogo.
+9. Para publicar cambios autorizados, sigue el flujo de `README.md`. Incluye los datos, las imágenes y el índice en el mismo commit. Tras actualizar `main`, ejecuta `bash scripts/publicar.sh` y comprueba la URL de GitHub Pages. No reescribas el historial ni utilices envíos forzados. No incluyas secretos, rutas absolutas ni dependencias de ejecución externas.

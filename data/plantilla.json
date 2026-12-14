@@ -1,0 +1,54 @@
+{
+  "id": "id-unico",
+  "slug": "nombre-del-plato",
+  "nombre": "Nombre del plato",
+  "descripcion": "Descripción breve",
+  "categorias": ["Primer plato"],
+  "imagen": null,
+  "preparacion": 0,
+  "coccion": 0,
+  "dificultad": "Fácil",
+  "comensales": 1,
+  "ingredientes": [
+    {
+      "grupo": "",
+      "items": [
+        {
+          "id": "ingrediente",
+          "nombre": "Nombre del ingrediente",
+          "cantidad": 1,
+          "unidad": "unidad",
+          "fijo": false,
+          "excepciones": {}
+        }
+      ]
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "",
+      "texto": "Instrucciones con referencia opcional a {ingrediente}.",
+      "minutos": null,
+      "temperatura": null,
+      "imagen": null
+    }
+  ],
+  "nutricion": {
+    "energia": null,
+    "proteinas": null,
+    "hidratos": null,
+    "grasas": null,
+    "fibra": null,
+    "azucares": null,
+    "saturadas": null,
+    "sal": null
+  },
+  "consejos": [],
+  "sustituciones": [],
+  "conservacion": [],
+  "variantes": [],
+  "alergenos": [],
+  "notas": [],
+  "etiquetas": [],
+  "fecha": "AAAA-MM-DD"
+}
