@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { validate } from '../scripts/index.mjs';
 import { categories, units } from '../assets/js/config.mjs';
-import { matches, quantity, instructions, summary, duration } from '../assets/js/model.mjs';
+import { matches, quantity, instructions, summary, duration, totalDuration } from '../assets/js/model.mjs';
 
 function example() {
   const recipe = JSON.parse(readFileSync(new URL('../data/plantilla.json', import.meta.url)));
@@ -45,4 +45,21 @@ test('Se rechazan errores antes de generar el índice', () => {
     { ingredientes: [] }, { imagen: 'https://example.org/foto.jpg' }]) {
     assert.throws(() => validate({ ...example(), ...changes }, 'muestra.json'));
   }
+});
+
+test('Los intervalos de cantidades escalan y los tiempos se conservan en las tarjetas', () => {
+  const item = { cantidad: 3, cantidadMax: 4, unidad: 'hoja' };
+  const people = [1, 2, 3, 4];
+  assert.deepEqual(people.map(n => quantity(item, n)),
+    ['3–4 hojas', '6–8 hojas', '9–12 hojas', '12–16 hojas']);
+  assert.deepEqual(people.map(n => quantity({ cantidad: 0.125, unidad: 'cucharadita' }, n)),
+    ['⅛ cucharadita', '¼ cucharadita', '⅜ cucharadita', '½ cucharadita']);
+  const recipe = { ...example(), preparacion: 10, preparacionMax: 15, coccion: 35, coccionMax: 45 };
+  assert.equal(totalDuration(recipe), '45 min');
+  Object.assign(recipe, { total: 45, totalMax: 55 });
+  validate(recipe, 'muestra.json');
+  assert.equal(totalDuration(summary(recipe)), '45–55 min');
+  assert.throws(() => validate({ ...recipe, totalMax: 40 }, 'muestra.json'));
+  recipe.ingredientes[0].items[0].cantidadMax = 0.5;
+  assert.throws(() => validate(recipe, 'muestra.json'));
 });

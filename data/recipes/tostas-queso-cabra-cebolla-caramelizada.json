@@ -1,0 +1,132 @@
+{
+  "id": "tostas-queso-cabra-cebolla-caramelizada",
+  "slug": "tostas-queso-cabra-cebolla-caramelizada",
+  "nombre": "Tostas de queso de cabra, cebolla caramelizada y nueces",
+  "descripcion": "Dos pequeñas tostas crujientes con queso de cabra fundente, cebolla lentamente caramelizada y nueces.",
+  "categorias": [
+    "Primer plato",
+    "Almuerzo",
+    "Merienda"
+  ],
+  "imagen": null,
+  "preparacion": 5,
+  "preparacionMax": 10,
+  "coccion": 30,
+  "coccionMax": 40,
+  "total": 35,
+  "totalMax": 45,
+  "dificultad": "Fácil",
+  "comensales": 1,
+  "ingredientes": [
+    {
+      "grupo": "",
+      "items": [
+        {
+          "id": "pan",
+          "nombre": "Pan integral (2 rebanadas pequeñas por persona)",
+          "cantidad": 40,
+          "unidad": "g"
+        },
+        {
+          "id": "queso",
+          "nombre": "Queso de cabra en rulo",
+          "cantidad": 30,
+          "unidad": "g"
+        },
+        {
+          "id": "cebolla",
+          "nombre": "Cebolla blanca o morada",
+          "cantidad": 60,
+          "unidad": "g"
+        },
+        {
+          "id": "nueces",
+          "nombre": "Nueces peladas",
+          "cantidad": 10,
+          "unidad": "g"
+        },
+        {
+          "id": "aceite",
+          "nombre": "Aceite de oliva virgen extra",
+          "cantidad": 5,
+          "unidad": "g"
+        },
+        {
+          "id": "sal",
+          "nombre": "Sal",
+          "cantidad": null,
+          "unidad": "al gusto"
+        },
+        {
+          "id": "agua",
+          "nombre": "Agua, si hace falta",
+          "cantidad": null,
+          "unidad": "al gusto"
+        }
+      ]
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Corta la cebolla",
+      "texto": "Retira la piel seca y los extremos. Divide la cebolla por la mitad, apoya la cara plana en la tabla y corta en tiras de 2–3 mm."
+    },
+    {
+      "titulo": "Comienza el pochado",
+      "texto": "Calienta el aceite en una sartén a fuego medio-bajo (4 de 9). Añade la cebolla y una pizca de sal y remueve para que se impregne de aceite. Cocina 5 minutos hasta que empiece a ablandarse."
+    },
+    {
+      "titulo": "Carameliza lentamente",
+      "texto": "Baja a fuego bajo (2–3 de 9) y cocina otros 20–30 minutos, removiendo cada 3–5 minutos. Si se pega o se seca, incorpora una cucharada de agua, raspa suavemente el fondo y continúa. La cebolla estará lista cuando se vea muy blanda, de color dorado o marrón claro y con sabor dulce. No debe estar quemada. No es necesario añadir azúcar; para cantidades grandes puede tardar 40–50 minutos."
+    },
+    {
+      "titulo": "Precalienta el horno",
+      "texto": "Cuando la cebolla esté casi lista, enciende el horno a 190 °C con calor arriba y abajo. Coloca una rejilla a media altura."
+    },
+    {
+      "titulo": "Prepara el pan y el queso",
+      "texto": "Corta el pan en rebanadas de 1–1,5 cm de grosor. Si es muy blando, tuéstalo previamente 2–3 minutos. Corta el queso de cabra frío en discos o trozos y reparte la cantidad correspondiente por tosta. Pica las nueces groseramente con un cuchillo, evitando triturarlas por completo."
+    },
+    {
+      "titulo": "Monta las tostas",
+      "texto": "Coloca el pan en la bandeja, distribuye una capa de cebolla caramelizada por encima y añade el queso. Reserva las nueces para después del horno para evitar que se quemen."
+    },
+    {
+      "titulo": "Hornea",
+      "texto": "Introduce la bandeja durante 5–7 minutos, hasta que el queso esté blando y el pan crujiente. Si quieres dorar el queso, activa el grill el último minuto y no apartes la vista de la bandeja. Retira con guantes."
+    },
+    {
+      "titulo": "Termina y sirve",
+      "texto": "Reparte las nueces por encima y sirve templado. Puedes añadir unas hojas de tomillo si tienes en casa (opcional)."
+    }
+  ],
+  "nutricion": {
+    "energia": 340,
+    "proteinas": 14,
+    "hidratos": 20,
+    "grasas": 22,
+    "fibra": 4
+  },
+  "consejos": [
+    "Utensilios. Tabla, cuchillo, sartén, cuchara de madera, horno, bandeja y guantes de horno.",
+    "Si la cebolla ya está preparada, las tostas llevan unos 10 minutos.",
+    "Cada ración corresponde a dos tostas pequeñas.",
+    "Si utilizas cebolla caramelizada comercial, consulta su etiqueta, porque puede contener azúcar y aceite adicionales.",
+    "Monta y hornea las tostas justo antes de servir."
+  ],
+  "conservacion": [
+    "La cebolla puede prepararse previamente y guardarse en un recipiente cerrado en el frigorífico durante 2–3 días."
+  ],
+  "alergenos": [
+    "Gluten, leche y frutos de cáscara (nueces). Revisar si el pan contiene sésamo u otros alérgenos.",
+    "Revisa las etiquetas comerciales de los productos utilizados."
+  ],
+  "etiquetas": [
+    "tostas",
+    "aperitivo",
+    "queso de cabra",
+    "cebolla",
+    "nueces"
+  ],
+  "fecha": "2026-12-14"
+}

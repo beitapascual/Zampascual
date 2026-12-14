@@ -9,13 +9,13 @@ export const categories = ['Primer plato', 'Segundo plato', 'Postre', 'Almuerzo'
 export const levels = ['Fácil', 'Media', 'Difícil'];
 export const units = {
   g: 'g', kg: 'kg', ml: 'ml', l: 'l', unidad: 'unidades', cucharada: 'cucharadas',
-  cucharadita: 'cucharaditas', diente: 'dientes', pizca: 'pizcas', 'al gusto': 'al gusto',
+  cucharadita: 'cucharaditas', diente: 'dientes', pizca: 'pizcas', hoja: 'hojas', 'al gusto': 'al gusto',
 };
 export const nutrients = {
-  energia: 'Energía', proteinas: 'Proteínas', hidratos: 'Hidratos de carbono', grasas: 'Grasas',
+  energia: 'Energía', proteinas: 'Proteínas', hidratos: 'Hidratos disponibles', grasas: 'Grasas',
   fibra: 'Fibra', azucares: 'Azúcares', saturadas: 'Grasas saturadas', sal: 'Sal',
 };
 export const extras = {
   consejos: 'Consejos', sustituciones: 'Sustituciones', conservacion: 'Conservación',
-  variantes: 'Variantes', alergenos: 'Alérgenos', notas: 'Notas de familia',
+  variantes: 'Variantes', alergenos: 'Alérgenos orientativos', notas: 'Notas de familia',
 };

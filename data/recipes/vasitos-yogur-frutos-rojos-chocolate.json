@@ -1,0 +1,98 @@
+{
+  "id": "vasitos-yogur-frutos-rojos-chocolate",
+  "slug": "vasitos-yogur-frutos-rojos-chocolate",
+  "nombre": "Vasitos de yogur griego con frutos rojos y chocolate negro",
+  "descripcion": "Yogur cremoso con frutos rojos y virutas de chocolate negro, sin necesidad de cocinar.",
+  "categorias": [
+    "Postre",
+    "Merienda",
+    "Almuerzo"
+  ],
+  "imagen": null,
+  "preparacion": 5,
+  "preparacionMax": 10,
+  "coccion": 0,
+  "total": 5,
+  "totalMax": 10,
+  "dificultad": "Fácil",
+  "comensales": 1,
+  "ingredientes": [
+    {
+      "grupo": "",
+      "items": [
+        {
+          "id": "yogur",
+          "nombre": "Yogur griego natural alto en proteína y sin azúcar añadido",
+          "cantidad": 125,
+          "unidad": "g"
+        },
+        {
+          "id": "fruta",
+          "nombre": "Frutos rojos frescos (fresas, arándanos, frambuesas o mezcla)",
+          "cantidad": 50,
+          "unidad": "g"
+        },
+        {
+          "id": "chocolate",
+          "nombre": "Chocolate negro del 85 % de cacao",
+          "cantidad": 10,
+          "unidad": "g"
+        },
+        {
+          "id": "canela",
+          "nombre": "Canela (opcional)",
+          "cantidad": null,
+          "unidad": "al gusto"
+        }
+      ]
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Prepara la fruta",
+      "texto": "Lávate las manos. Coloca los frutos rojos frescos en un colador y enjuágalos con cuidado bajo agua corriente. Escurre y seca ligeramente. Si usas fresas, quita las hojas y córtalas en trozos pequeños. Retira las frutas deterioradas. Si usas fruta congelada, sigue las instrucciones de seguridad del envase (algunas requieren cocción); si la cocinas, deja que se enfríe antes de añadirla al yogur."
+    },
+    {
+      "titulo": "Prepara el yogur",
+      "texto": "Abre el envase, remuévelo con una cuchara hasta obtener una textura homogénea y reparte la cantidad correspondiente en cada vaso. No es necesario añadir azúcar."
+    },
+    {
+      "titulo": "Añade los frutos rojos",
+      "texto": "Reparte la fruta por encima del yogur. Si quieres que se vean capas, pon parte de la fruta en el fondo antes del yogur y el resto arriba."
+    },
+    {
+      "titulo": "Prepara el chocolate",
+      "texto": "Pesa la cantidad correspondiente de chocolate. Rállalo sobre un plato usando un rallador, o pícalo sobre una tabla con un cuchillo. Reparte las virutas entre los vasitos."
+    },
+    {
+      "titulo": "Termina y sirve",
+      "texto": "Añade una pizca de canela si te gusta. Sirve frío o guarda tapado en el frigorífico hasta el momento de comer."
+    }
+  ],
+  "nutricion": {
+    "energia": 165,
+    "proteinas": 14,
+    "hidratos": 12,
+    "grasas": 6,
+    "fibra": 3
+  },
+  "consejos": [
+    "Utensilios. Vaso o cuenco, cuchara, rallador, colador y báscula opcional.",
+    "El chocolate queda mejor si se añade justo antes de servir.",
+    "Si se usa yogur griego entero en lugar de alto en proteína, los valores cambian."
+  ],
+  "conservacion": [
+    "Se puede preparar el mismo día y conservar tapado en frío hasta 24 horas, respetando la fecha de consumo del yogur."
+  ],
+  "alergenos": [
+    "Leche. El chocolate puede contener soja o trazas de frutos de cáscara; revisar la etiqueta."
+  ],
+  "etiquetas": [
+    "yogur",
+    "frutos rojos",
+    "chocolate",
+    "rápido",
+    "sin horno"
+  ],
+  "fecha": "2026-12-14"
+}

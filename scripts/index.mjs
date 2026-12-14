@@ -36,6 +36,11 @@ export function validate(r, filename) {
   check(r.categorias.length && r.categorias.every(c => categories.includes(c)) &&
     new Set(r.categorias).size === r.categorias.length, 'Categorías vacías, repetidas o desconocidas');
   check(validMinutes(r.preparacion) && validMinutes(r.coccion), 'Tiempos no válidos');
+  if (r.total != null) check(validMinutes(r.total), 'Tiempo total no válido');
+  for (const key of ['preparacion', 'coccion', 'total']) {
+    const max = r[key + 'Max'];
+    if (max != null) check(validMinutes(max) && max > r[key], 'Intervalo no válido en ' + key);
+  }
   check(levels.includes(r.dificultad), 'Dificultad desconocida');
   check(r.comensales === 1, 'Las cantidades deben ser para una persona');
   check(/^\d{4}-\d\d-\d\d$/.test(r.fecha) && Number.isFinite(Date.parse(r.fecha)) &&
@@ -58,6 +63,10 @@ export function validate(r, filename) {
       const overrides = item.excepciones ?? {};
       check(record(overrides) && Object.entries(overrides).every(([n, v]) =>
         /^[1-4]$/.test(n) && positive(v)), 'Excepciones incorrectas en ' + item.id);
+      if (item.cantidadMax != null) {
+        check(positive(item.cantidadMax) && positive(item.cantidad) && item.cantidadMax > item.cantidad &&
+          !item.fijo && !Object.keys(overrides).length, 'Intervalo de cantidad incorrecto en ' + item.id);
+      }
       check(item.unidad === 'al gusto' ? item.cantidad == null && !Object.keys(overrides).length :
         positive(item.cantidad), 'Cantidad incorrecta en ' + item.id);
     }

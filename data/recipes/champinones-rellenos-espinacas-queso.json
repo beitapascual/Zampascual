@@ -1,0 +1,146 @@
+{
+  "id": "champinones-rellenos-espinacas-queso",
+  "slug": "champinones-rellenos-espinacas-queso",
+  "nombre": "Champiñones gratinados rellenos de espinacas y queso",
+  "descripcion": "Champiñones grandes rellenos de espinacas, sus propios tallos y queso cottage, gratinados con mozzarella y acompañados de pan tostado.",
+  "categorias": [
+    "Segundo plato"
+  ],
+  "imagen": null,
+  "preparacion": 10,
+  "preparacionMax": 15,
+  "coccion": 20,
+  "coccionMax": 25,
+  "total": 30,
+  "totalMax": 35,
+  "dificultad": "Fácil",
+  "comensales": 1,
+  "ingredientes": [
+    {
+      "grupo": "",
+      "items": [
+        {
+          "id": "champinones",
+          "nombre": "Champiñones grandes o portobellos (el número depende del tamaño)",
+          "cantidad": 200,
+          "unidad": "g"
+        },
+        {
+          "id": "espinacas",
+          "nombre": "Espinacas frescas",
+          "cantidad": 100,
+          "unidad": "g"
+        },
+        {
+          "id": "queso",
+          "nombre": "Queso cottage o requesón (cálculo con cottage al 2 % de grasa)",
+          "cantidad": 100,
+          "unidad": "g"
+        },
+        {
+          "id": "mozzarella",
+          "nombre": "Mozzarella rallada",
+          "cantidad": 50,
+          "unidad": "g"
+        },
+        {
+          "id": "ajo",
+          "nombre": "Ajo (unos 3 g por diente)",
+          "cantidad": 1,
+          "unidad": "diente"
+        },
+        {
+          "id": "pan",
+          "nombre": "Pan integral de semillas (aprox. 2 rebanadas por persona)",
+          "cantidad": 60,
+          "unidad": "g"
+        },
+        {
+          "id": "aceite",
+          "nombre": "Aceite de oliva virgen extra",
+          "cantidad": 5,
+          "unidad": "g"
+        },
+        {
+          "id": "oregano",
+          "nombre": "Orégano seco",
+          "cantidad": 0.25,
+          "unidad": "cucharadita"
+        },
+        {
+          "id": "sal",
+          "nombre": "Sal y pimienta",
+          "cantidad": null,
+          "unidad": "al gusto"
+        }
+      ]
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Precalienta el horno",
+      "texto": "Enciéndelo a 200 °C con calor arriba y abajo (180 °C con ventilador) y coloca la rejilla a media altura. Prepara una bandeja con bordes porque los champiñones liberan líquido al cocinarse."
+    },
+    {
+      "titulo": "Limpia los champiñones",
+      "texto": "Retira la tierra con papel ligeramente húmedo o enjuágalos rápidamente bajo el grifo y sécalos. No los dejes en remojo. Gira y tira suavemente de cada tallo para separarlo del sombrero sin romperlo. Corta la parte terrosa de los tallos, desecha ese extremo y pica muy fino el resto. Si los portobellos tienen láminas muy oscuras y quieres un relleno más claro, puedes retirar parte de ellas con una cucharilla; no es imprescindible."
+    },
+    {
+      "titulo": "Prepara las espinacas y el ajo",
+      "texto": "Lava las espinacas, escúrrelas bien y córtalas en trozos si las hojas son grandes. Pela el ajo y pícalo finamente."
+    },
+    {
+      "titulo": "Saltea el relleno",
+      "texto": "Calienta el aceite en una sartén a fuego medio (5–6 de 9). Incorpora los tallos picados y cocina 2–3 minutos, removiendo. Añade el ajo y cocina unos 30 segundos, sin que se queme. Añade las espinacas poco a poco, removiendo hasta que pierdan volumen, durante otros 2–4 minutos. Si queda agua en la sartén, deja que se evapore antes de apagar el fuego. El relleno no debe quedar aguado."
+    },
+    {
+      "titulo": "Mezcla el queso",
+      "texto": "Retira la sartén del fuego. Si el cottage o requesón tiene exceso de suero, escúrrelo unos minutos en un colador. Pasa el salteado a un bol, incorpora el queso cottage, el orégano y la pimienta. Añade un poco de sal, teniendo en cuenta que la mozzarella también aporta sal. Mezcla con una cuchara hasta distribuir bien los ingredientes."
+    },
+    {
+      "titulo": "Rellena los champiñones",
+      "texto": "Coloca los sombreros en la bandeja con la cavidad hacia arriba. Reparte el relleno con una cuchara, presionando ligeramente para que se mantenga dentro, sin romper los sombreros. Si queda relleno, ponlo en un recipiente pequeño apto para horno. Reparte la mozzarella rallada por encima."
+    },
+    {
+      "titulo": "Hornea y gratina",
+      "texto": "Introduce la bandeja y cocina durante 12–18 minutos. Comprueba que los champiñones están tiernos al pincharlos y que la mozzarella se ha fundido. Si están muy gruesos, prolonga 3–5 minutos. Para dorar más el queso, usa el grill durante 1–2 minutos, vigilando continuamente. Retira con guantes y deja reposar 2 minutos."
+    },
+    {
+      "titulo": "Tuesta el pan",
+      "texto": "Mientras los champiñones están en el horno, tuesta las rebanadas en una tostadora o en una sartén limpia a fuego medio durante 1–2 minutos por lado. No hace falta añadir aceite."
+    },
+    {
+      "titulo": "Sirve",
+      "texto": "Reparte los champiñones rellenos en los platos con una espátula y acompaña con el pan tostado. Si hay líquido en la bandeja, deja que escurra unos segundos antes de emplatar."
+    }
+  ],
+  "nutricion": {
+    "energia": 470,
+    "proteinas": 39,
+    "hidratos": 34,
+    "grasas": 18,
+    "fibra": 8
+  },
+  "consejos": [
+    "Utensilios. Horno, bandeja con bordes, tabla, cuchillo, paño limpio o papel de cocina, sartén, bol, cuchara y tostadora o sartén limpia.",
+    "El cálculo nutricional incluye el pan tostado.",
+    "Para evitar que los champiñones queden acuosos, seca bien las verduras y deja evaporar el agua del salteado.",
+    "Usa champiñones de tamaño parecido y no amontones las piezas.",
+    "Si se desea un plato vegetariano estricto, comprobar que el cuajo de los quesos sea microbiano o vegetal."
+  ],
+  "conservacion": [
+    "Conserva las sobras tapadas en el frigorífico, antes de 2 horas, durante un máximo orientativo de 2 días; recalienta hasta que estén bien calientes."
+  ],
+  "alergenos": [
+    "Leche, gluten y, según el pan, sésamo u otras semillas/alérgenos declarados.",
+    "Revisa las etiquetas comerciales de los productos utilizados."
+  ],
+  "etiquetas": [
+    "champiñones",
+    "espinacas",
+    "queso",
+    "horno",
+    "vegetariano si los quesos son aptos"
+  ],
+  "fecha": "2026-12-14"
+}

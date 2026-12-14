@@ -24,7 +24,7 @@ legend,.ingredients h3{font:650 1.05rem var(--sans);letter-spacing:0;color:var(-
 .ingredients ul,.steps ol{padding:0;list-style:none;margin:12px 0 0}
 .item,.steps label{cursor:pointer;min-height:48px}
 .item{padding:10px 0;gap:10px}
-.item strong{margin-left:auto;text-align:right;font-size:.95rem;font-weight:600;max-width:48%}
+.item strong{margin-left:auto;text-align:right;font-size:.95rem;font-weight:600;flex-shrink:0;white-space:nowrap}
 input[type=checkbox]{width:21px;height:21px;flex:none;accent-color:var(--olive);margin:0;cursor:pointer}
 .item input:checked~*,.steps label:has(:checked) .instruction{text-decoration:line-through;color:var(--muted)}
 .method li+li{border-top:1px solid var(--line)}

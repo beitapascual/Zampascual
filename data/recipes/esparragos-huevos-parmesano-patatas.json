@@ -1,0 +1,140 @@
+{
+  "id": "esparragos-huevos-parmesano-patatas",
+  "slug": "esparragos-huevos-parmesano-patatas",
+  "nombre": "Espárragos verdes con huevos, parmesano y patatas crujientes",
+  "descripcion": "Patatas doradas en sartén con ajo, espárragos a la plancha, huevos y lascas de parmesano.",
+  "categorias": [
+    "Segundo plato"
+  ],
+  "imagen": null,
+  "preparacion": 10,
+  "coccion": 15,
+  "coccionMax": 20,
+  "total": 25,
+  "totalMax": 30,
+  "dificultad": "Fácil",
+  "comensales": 1,
+  "ingredientes": [
+    {
+      "grupo": "",
+      "items": [
+        {
+          "id": "esparragos",
+          "nombre": "Espárragos verdes limpios, sin el extremo leñoso",
+          "cantidad": 200,
+          "unidad": "g"
+        },
+        {
+          "id": "huevos",
+          "nombre": "Huevos medianos (unos 50 g sin cáscara por huevo)",
+          "cantidad": 2,
+          "unidad": "unidad"
+        },
+        {
+          "id": "patatas",
+          "nombre": "Patatas",
+          "cantidad": 175,
+          "unidad": "g"
+        },
+        {
+          "id": "parmesano",
+          "nombre": "Queso parmesano",
+          "cantidad": 20,
+          "unidad": "g"
+        },
+        {
+          "id": "ajo",
+          "nombre": "Ajo (unos 3 g por diente)",
+          "cantidad": 1,
+          "unidad": "diente"
+        },
+        {
+          "id": "aceite-patatas",
+          "nombre": "Aceite de oliva virgen extra para las patatas",
+          "cantidad": 5,
+          "unidad": "g"
+        },
+        {
+          "id": "aceite-esparragos",
+          "nombre": "Aceite de oliva virgen extra para los espárragos",
+          "cantidad": 3,
+          "unidad": "g"
+        },
+        {
+          "id": "aceite-huevos",
+          "nombre": "Aceite de oliva virgen extra para los huevos",
+          "cantidad": 2,
+          "unidad": "g"
+        },
+        {
+          "id": "sal",
+          "nombre": "Sal y pimienta negra",
+          "cantidad": null,
+          "unidad": "al gusto"
+        }
+      ]
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Lava y corta las patatas",
+      "texto": "Enjuágalas bien bajo el grifo, pélalas si lo prefieres y córtalas en dados de aproximadamente 1,5 cm. Intenta que todos tengan un tamaño parecido. Pela y pica finamente el ajo y resérvalo."
+    },
+    {
+      "titulo": "Ablanda las patatas en el microondas",
+      "texto": "Pon los dados en un recipiente apto, añade una o dos cucharadas de agua y cúbrelo con una tapa ventilada o una tapa apta sin cerrar herméticamente. Cocina a 800 W unos 4–6 minutos para una ración, o aproximadamente 5–7 minutos para dos, removiendo a mitad de tiempo. Abre la tapa en dirección contraria a la cara para evitar quemaduras por vapor. Pincha un dado: tiene que estar casi tierno pero conservar su forma. Si está duro, cocina en intervalos de 1 minuto. Para cantidades grandes, utiliza tandas. Escurre y seca bien las patatas."
+    },
+    {
+      "titulo": "Dora las patatas",
+      "texto": "Calienta en una sartén el aceite reservado para las patatas ({aceite-patatas}) a fuego medio-alto (7 de 9). Extiende los dados en una sola capa y deja que se doren 2–3 minutos antes de remover. Cocina en total 5–8 minutos, girándolos para dorar varias caras. Añade el ajo picado durante el último minuto para que no se queme. Salpimenta y retira a un plato."
+    },
+    {
+      "titulo": "Limpia los espárragos",
+      "texto": "Lávalos y sécalos. Corta o rompe los 2–4 cm inferiores, que suelen ser duros y fibrosos. Si son muy gruesos, puedes pelar ligeramente la base con un pelador. Procura pesarlos después de retirar la parte no comestible."
+    },
+    {
+      "titulo": "Cocina los espárragos",
+      "texto": "Calienta otra sartén a fuego medio-alto (6–7 de 9), añade su parte de aceite ({aceite-esparragos}) y coloca los espárragos en una capa. Cocina 6–8 minutos girándolos cada 1–2 minutos. Los gruesos pueden necesitar un poco más. Si se doran por fuera y siguen duros por dentro, añade una cucharada de agua y tapa durante 1–2 minutos. Deben estar tiernos al pincharlos y todavía ligeramente firmes."
+    },
+    {
+      "titulo": "Haz los huevos a la plancha",
+      "texto": "Utiliza una sartén antiadherente limpia. Calienta el aceite restante ({aceite-huevos}) a fuego medio (4–5 de 9). Casca cada huevo en una taza para retirar posibles trozos de cáscara y deslízalo con cuidado en la sartén. Lávate las manos después de manipular los huevos. Cocina 3–5 minutos, bajando el fuego si los bordes se queman. Para que la parte superior se cocine sin dar la vuelta, tapa la sartén durante el último minuto. La opción de menor riesgo es cocinar hasta que tanto la clara como la yema estén firmes, especialmente para personas mayores, embarazadas, niños pequeños o inmunodeprimidas. Si se prefiere la yema menos hecha, utiliza huevo pasteurizado y sirve inmediatamente. Para varias personas, haz tandas sin amontonar los huevos."
+    },
+    {
+      "titulo": "Prepara el parmesano",
+      "texto": "Usa un pelador para sacar lascas finas del queso, o rállalo si lo prefieres."
+    },
+    {
+      "titulo": "Emplata",
+      "texto": "Reparte las patatas como base, añade los espárragos, coloca los huevos encima con una espátula y termina con el parmesano y pimienta negra. Sirve inmediatamente."
+    }
+  ],
+  "nutricion": {
+    "energia": 495,
+    "proteinas": 28,
+    "hidratos": 33,
+    "grasas": 26,
+    "fibra": 8
+  },
+  "consejos": [
+    "Utensilios. Tabla y cuchillo, pelador, recipiente para microondas con tapa ventilada, dos sartenes antiadherentes si es posible, espátula y pelador o rallador para el queso.",
+    "El tiempo total de 25–30 minutos supone que se cocinan algunos componentes en paralelo.",
+    "Secar bien las patatas antes de dorarlas y evitar amontonarlas es clave para que queden crujientes.",
+    "Si no tienes microondas, cuece los dados de patata en agua hirviendo unos 8–12 minutos, escúrrelos y sigue con el dorado."
+  ],
+  "conservacion": [
+    "Las patatas y los espárragos cocinados pueden guardarse tapados y refrigerados hasta 2 días; prepara los huevos en el momento de servir."
+  ],
+  "alergenos": [
+    "Huevo y leche.",
+    "Revisa las etiquetas comerciales de los productos utilizados."
+  ],
+  "etiquetas": [
+    "espárragos",
+    "huevo",
+    "patatas",
+    "parmesano",
+    "cena"
+  ],
+  "fecha": "2026-12-14"
+}

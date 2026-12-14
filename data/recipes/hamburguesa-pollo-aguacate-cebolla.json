@@ -1,0 +1,181 @@
+{
+  "id": "hamburguesa-pollo-aguacate-cebolla",
+  "slug": "hamburguesa-pollo-aguacate-cebolla",
+  "nombre": "Hamburguesa de pollo con aguacate, cebolla y salsa de yogur",
+  "descripcion": "Hamburguesa casera de pollo especiado, con espinacas, tomate, aguacate, cebolla pochada y salsa de yogur al limón.",
+  "categorias": [
+    "Segundo plato"
+  ],
+  "imagen": null,
+  "preparacion": 10,
+  "coccion": 15,
+  "coccionMax": 20,
+  "total": 25,
+  "totalMax": 30,
+  "dificultad": "Fácil",
+  "comensales": 1,
+  "ingredientes": [
+    {
+      "grupo": "Hamburguesa y montaje",
+      "items": [
+        {
+          "id": "pollo",
+          "nombre": "Carne picada de pollo (puede sustituirse por pavo)",
+          "cantidad": 150,
+          "unidad": "g"
+        },
+        {
+          "id": "pan",
+          "nombre": "Pan integral de hamburguesa (aprox. 70 g por unidad)",
+          "cantidad": 1,
+          "unidad": "unidad"
+        },
+        {
+          "id": "aguacate",
+          "nombre": "Aguacate sin piel ni hueso (aprox. medio por persona)",
+          "cantidad": 70,
+          "unidad": "g"
+        },
+        {
+          "id": "cebolla",
+          "nombre": "Cebolla morada",
+          "cantidad": 50,
+          "unidad": "g"
+        },
+        {
+          "id": "espinacas",
+          "nombre": "Espinacas frescas",
+          "cantidad": 20,
+          "unidad": "g"
+        },
+        {
+          "id": "tomate",
+          "nombre": "Tomate (unas 2 rodajas por persona)",
+          "cantidad": 40,
+          "unidad": "g"
+        },
+        {
+          "id": "aceite-cebolla",
+          "nombre": "Aceite de oliva virgen extra para la cebolla",
+          "cantidad": 5,
+          "unidad": "g"
+        },
+        {
+          "id": "aceite-carne",
+          "nombre": "Aceite de oliva virgen extra para la carne",
+          "cantidad": 2,
+          "unidad": "g"
+        },
+        {
+          "id": "ajo",
+          "nombre": "Ajo en polvo",
+          "cantidad": 0.25,
+          "unidad": "cucharadita"
+        },
+        {
+          "id": "pimenton",
+          "nombre": "Pimentón dulce",
+          "cantidad": 0.25,
+          "unidad": "cucharadita"
+        },
+        {
+          "id": "sal",
+          "nombre": "Sal y pimienta",
+          "cantidad": null,
+          "unidad": "al gusto"
+        }
+      ]
+    },
+    {
+      "grupo": "Salsa",
+      "items": [
+        {
+          "id": "yogur",
+          "nombre": "Yogur griego natural sin azúcar (aprox. 2 cucharadas por persona)",
+          "cantidad": 30,
+          "unidad": "g"
+        },
+        {
+          "id": "limon",
+          "nombre": "Zumo de limón (aprox. 2 cucharaditas por persona)",
+          "cantidad": 10,
+          "unidad": "ml"
+        },
+        {
+          "id": "ajo-salsa",
+          "nombre": "Ajo en polvo",
+          "cantidad": 1,
+          "unidad": "pizca"
+        },
+        {
+          "id": "sal-salsa",
+          "nombre": "Sal y pimienta",
+          "cantidad": null,
+          "unidad": "al gusto"
+        }
+      ]
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Lava y corta las verduras",
+      "texto": "Lava las espinacas y el tomate, y sécalos. Corta el tomate en rodajas finas. Pela la cebolla, córtala por la mitad y después en tiras de unos 2–3 mm. Reserva el tomate y las espinacas lejos de la carne cruda."
+    },
+    {
+      "titulo": "Pocha la cebolla",
+      "texto": "Calienta el aceite reservado para la cebolla ({aceite-cebolla}) en una sartén a fuego medio-bajo (4 de 9). Añade la cebolla y una pizca de sal. Cocina 10–15 minutos, removiendo cada 1–2 minutos. Tiene que volverse blanda, translúcida y ligeramente dorada, no crujiente ni quemada. Si empieza a pegarse, añade una cucharada de agua. Retírala a un plato limpio."
+    },
+    {
+      "titulo": "Prepara la salsa",
+      "texto": "Exprime el limón y retira las semillas. Mezcla el yogur con el zumo, el ajo en polvo, una pizca de sal y pimienta. Remueve hasta que no haya grumos y reserva en la nevera."
+    },
+    {
+      "titulo": "Forma la hamburguesa",
+      "texto": "Coloca la carne picada en un bol, añade el ajo, el pimentón, sal y pimienta, y mezcla suavemente. Divide en tantas porciones como comensales. Con las manos limpias, aplana cada porción hasta formar un disco ligeramente más ancho que el pan y de 1,5–2 cm de grosor. No la compactes en exceso. Lávate bien las manos y limpia superficies y utensilios después de tocar la carne cruda."
+    },
+    {
+      "titulo": "Cocina la carne",
+      "texto": "Calienta otra sartén a fuego medio-alto (6–7 de 9) durante un minuto, añade el aceite de la carne ({aceite-carne}) y coloca las hamburguesas separadas. Cocina aproximadamente 4–6 minutos por cada lado, sin aplastarlas con la espátula. Baja el fuego si se doran demasiado pronto. Comprueba que el centro alcanza 74 °C; continúa la cocción si hace falta. Utiliza un plato limpio para la carne cocinada."
+    },
+    {
+      "titulo": "Corta el aguacate",
+      "texto": "Lávalo por fuera, córtalo alrededor del hueso, separa las mitades girándolas y extrae el hueso y la pulpa con una cuchara. Corta en láminas finas."
+    },
+    {
+      "titulo": "Tuesta el pan",
+      "texto": "Abre el pan por la mitad. En una sartén limpia a fuego medio, coloca las caras interiores hacia abajo y deja 1–2 minutos hasta que estén ligeramente doradas. No necesitas añadir aceite."
+    },
+    {
+      "titulo": "Monta la hamburguesa",
+      "texto": "Coloca la base de pan en un plato y úntala con parte de la salsa. Añade las espinacas, el tomate, la hamburguesa, el aguacate y la cebolla pochada. Reparte el resto de salsa por encima, cierra con la tapa del pan y sirve caliente."
+    }
+  ],
+  "nutricion": {
+    "energia": 625,
+    "proteinas": 41,
+    "hidratos": 33,
+    "grasas": 34,
+    "fibra": 11
+  },
+  "consejos": [
+    "Utensilios. Dos sartenes o una sartén y un plato limpio, tabla y cuchillo, bol, espátula y termómetro de cocina recomendado.",
+    "La estimación utiliza carne picada de pollo con unos 8 g de grasa por 100 g.",
+    "Una carne más magra o una mezcla de vacuno y cerdo cambiará los valores.",
+    "Puedes comprar hamburguesas ya formadas, pero comprueba su peso e ingredientes."
+  ],
+  "conservacion": [
+    "Conserva los componentes por separado; refrigera la carne cocinada y consúmela en 2 días.",
+    "La hamburguesa montada es mejor recién hecha."
+  ],
+  "alergenos": [
+    "Gluten (pan), leche (yogur). El pan puede contener sésamo, huevo o soja; revisar etiqueta."
+  ],
+  "etiquetas": [
+    "hamburguesa",
+    "pollo",
+    "aguacate",
+    "pan integral",
+    "cena"
+  ],
+  "fecha": "2026-12-14"
+}

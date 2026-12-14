@@ -1,5 +1,5 @@
 import { site, nutrients, extras } from './config.mjs';
-import { duration, loadRecipe, instructions, quantity } from './model.mjs';
+import { duration, totalDuration, loadRecipe, instructions, quantity } from './model.mjs';
 import { $, escape, layout, icon, photo, notice, loadError, favorites, favoriteButton, toggleFavorite } from './ui.mjs';
 
 layout('recipe');
@@ -18,8 +18,8 @@ const number = new Intl.NumberFormat('es-ES');
 
 function presentation(r) {
   const details = [
-    ['Preparación', duration(r.preparacion)], ['Cocción', duration(r.coccion)],
-    ['Total', duration(r.preparacion + r.coccion)], ['Dificultad', r.dificultad],
+    ['Preparación', duration(r.preparacion, r.preparacionMax)], ['Cocción', duration(r.coccion, r.coccionMax)],
+    ['Total', totalDuration(r)], ['Dificultad', r.dificultad],
   ];
   return `<div class="presentation">
     <div class="cover">${photo(r.imagen, r.nombre, false)}</div>

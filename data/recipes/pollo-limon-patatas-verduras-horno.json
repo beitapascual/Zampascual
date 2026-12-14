@@ -1,0 +1,175 @@
+{
+  "id": "pollo-limon-patatas-verduras-horno",
+  "slug": "pollo-limon-patatas-verduras-horno",
+  "nombre": "Pollo al limón y hierbas aromáticas con patatas y verduras al horno",
+  "descripcion": "Pechuga de pollo asada con un adobo de limón, ajo y hierbas, acompañada de patatas, calabacín y cebolla morada.",
+  "categorias": [
+    "Segundo plato"
+  ],
+  "imagen": null,
+  "preparacion": 10,
+  "preparacionMax": 15,
+  "coccion": 35,
+  "coccionMax": 45,
+  "total": 45,
+  "totalMax": 55,
+  "dificultad": "Fácil",
+  "comensales": 1,
+  "ingredientes": [
+    {
+      "grupo": "Base de verduras",
+      "items": [
+        {
+          "id": "patatas",
+          "nombre": "Patatas",
+          "cantidad": 150,
+          "unidad": "g"
+        },
+        {
+          "id": "calabacin",
+          "nombre": "Calabacín",
+          "cantidad": 125,
+          "unidad": "g"
+        },
+        {
+          "id": "cebolla",
+          "nombre": "Cebolla morada",
+          "cantidad": 35,
+          "unidad": "g"
+        },
+        {
+          "id": "aceite-verduras",
+          "nombre": "Aceite de oliva virgen extra",
+          "cantidad": 6.5,
+          "unidad": "g"
+        },
+        {
+          "id": "romero",
+          "nombre": "Romero seco",
+          "cantidad": 0.25,
+          "unidad": "cucharadita"
+        },
+        {
+          "id": "sal",
+          "nombre": "Sal y pimienta",
+          "cantidad": null,
+          "unidad": "al gusto"
+        }
+      ]
+    },
+    {
+      "grupo": "Pollo y adobo",
+      "items": [
+        {
+          "id": "pollo",
+          "nombre": "Pechuga de pollo sin piel ni hueso (una pieza o dos filetes gruesos por persona)",
+          "cantidad": 200,
+          "unidad": "g"
+        },
+        {
+          "id": "limon",
+          "nombre": "Zumo de limón",
+          "cantidad": 20,
+          "unidad": "ml"
+        },
+        {
+          "id": "ajo",
+          "nombre": "Ajo (unos 3 g por diente)",
+          "cantidad": 1,
+          "unidad": "diente"
+        },
+        {
+          "id": "aceite-pollo",
+          "nombre": "Aceite de oliva virgen extra",
+          "cantidad": 3.5,
+          "unidad": "g"
+        },
+        {
+          "id": "tomillo",
+          "nombre": "Tomillo seco",
+          "cantidad": 0.25,
+          "unidad": "cucharadita"
+        },
+        {
+          "id": "pimenton",
+          "nombre": "Pimentón dulce",
+          "cantidad": 0.25,
+          "unidad": "cucharadita"
+        },
+        {
+          "id": "sal-pollo",
+          "nombre": "Sal y pimienta",
+          "cantidad": null,
+          "unidad": "al gusto"
+        }
+      ]
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Precalienta el horno",
+      "texto": "Coloca una rejilla a media altura y enciende el horno a 200 °C, calor arriba y abajo (aprox. 180 °C si usas ventilador). Déjalo precalentar mientras cortas los ingredientes. Prepara una bandeja con bordes, para recoger los jugos."
+    },
+    {
+      "titulo": "Corta las patatas",
+      "texto": "Lávalas bien bajo el grifo. Puedes pelarlas o conservar la piel si está sana y bien limpia. Corta cada patata por la mitad y después en gajos de no más de 1–1,5 cm de grosor. Cuanto más gruesos, más tardarán en hacerse."
+    },
+    {
+      "titulo": "Corta el calabacín y la cebolla",
+      "texto": "Lava el calabacín, retira los extremos y corta longitudinalmente por la mitad y luego en medias lunas de 1–1,5 cm. Pela la cebolla, retira los extremos y córtala en tiras de aproximadamente medio centímetro."
+    },
+    {
+      "titulo": "Aliña las verduras",
+      "texto": "Coloca las patatas, el calabacín y la cebolla en la bandeja. Añade el aceite destinado a las verduras ({aceite-verduras}), el romero, la sal y la pimienta. Remueve con las manos limpias o una cuchara y extiende todo en una sola capa. Usa una segunda bandeja si está demasiado llena."
+    },
+    {
+      "titulo": "Empieza a asar",
+      "texto": "Introduce la bandeja en el horno precalentado durante unos 15 minutos. Si los gajos son gruesos, necesitarán unos minutos extra antes de incorporar el pollo. Mientras se cocinan, prepara el adobo."
+    },
+    {
+      "titulo": "Haz el adobo",
+      "texto": "Pela el ajo y pícalo muy fino. Exprime el limón, retira las semillas y mezcla su zumo con el ajo, el aceite del pollo ({aceite-pollo}), el tomillo, el pimentón, sal y pimienta. No hace falta añadir agua en este momento."
+    },
+    {
+      "titulo": "Prepara el pollo",
+      "texto": "No laves las pechugas. Si son especialmente gruesas, ábrelas horizontalmente con un cuchillo sobre una tabla estable, sin separarlas del todo, o utiliza filetes gruesos de 2–3 cm para que el tiempo de cocción sea uniforme. Coloca la carne en el bol del adobo y dale la vuelta hasta cubrirla. Déjala reposar en la nevera mientras terminan los primeros 15 minutos del horno. Lávate las manos y limpia la tabla y los utensilios después de tocar la carne cruda."
+    },
+    {
+      "titulo": "Incorpora el pollo",
+      "texto": "Con guantes, saca la bandeja y déjala en una superficie resistente al calor. Remueve las verduras con una espátula y haz espacio para la carne. Coloca el pollo sin amontonar las piezas. Vierte el adobo sobrante en la bandeja antes de devolverla al horno; debe cocinarse completamente y no utilizarse crudo como salsa final."
+    },
+    {
+      "titulo": "Termina el asado",
+      "texto": "Hornea otros 18–22 minutos como punto de partida. Si las pechugas son enteras y gruesas, pueden necesitar 25–30 minutos o más. Mide la temperatura en el centro de la pieza más gruesa: debe alcanzar 74 °C. Pincha una patata con un tenedor; tiene que entrar fácilmente. Si el pollo ya está hecho y las patatas no, retira el pollo a un plato limpio y devuelve las verduras al horno. Si la bandeja se seca demasiado, añade unas cucharadas de agua o caldo durante la cocción."
+    },
+    {
+      "titulo": "Deja reposar y sirve",
+      "texto": "Retira la bandeja con guantes. Deja reposar el pollo unos 3–5 minutos antes de cortarlo. Sirve las patatas y verduras, coloca la pechuga encima y reparte los jugos bien cocinados de la bandeja."
+    }
+  ],
+  "nutricion": {
+    "energia": 490,
+    "proteinas": 50,
+    "hidratos": 31,
+    "grasas": 16,
+    "fibra": 5
+  },
+  "consejos": [
+    "Utensilios. Horno, bandeja amplia con bordes, tabla y cuchillo, bol para el adobo, pinzas, exprimidor opcional, guantes de horno y termómetro de cocina recomendado.",
+    "Si quieres más dorado, usa el grill solo al final durante 1–2 minutos, vigilando y sin prolongar innecesariamente la cocción del pollo."
+  ],
+  "conservacion": [
+    "Refrigera las sobras antes de 2 horas en recipientes poco profundos; consúmelas en 2–3 días y recalienta hasta 74 °C."
+  ],
+  "alergenos": [
+    "No se identifican alérgenos de declaración obligatoria en los ingredientes básicos; revisar etiquetas de mezclas de especias o caldo opcional."
+  ],
+  "etiquetas": [
+    "pollo",
+    "horno",
+    "patatas",
+    "verduras",
+    "comida familiar"
+  ],
+  "fecha": "2026-12-14"
+}
