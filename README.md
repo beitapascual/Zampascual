@@ -53,6 +53,7 @@ Usa texto plano en UTF-8. Las cantidades y los valores nutricionales son número
 | `preparacion`, `coccion` | Minutos enteros no negativos. Se suman si no se indica el total. Usa 0 solo si corresponde. |
 | `preparacionMax`, `coccionMax` | Opcionales. Indican el extremo superior en minutos si el tiempo es un intervalo. |
 | `total`, `totalMax` | Tiempo total explícito para tareas en paralelo o intervalos. Si se indica un máximo, incluye también el mínimo en `total`. |
+| `remojo`, `notaTiempo`, `notaNutricion` | Textos opcionales. El remojo se muestra aparte, fuera del tiempo total. Las notas aclaran las fases del cocinado y el cálculo de las estimaciones. |
 | `dificultad` | Fácil, Media o Difícil. |
 | `comensales` | Siempre 1 para los datos de referencia. La vista empieza en 2. |
 | `ingredientes` | Lista de grupos con uno o varios elementos. |
@@ -60,7 +61,7 @@ Usa texto plano en UTF-8. Las cantidades y los valores nutricionales son número
 | `nutricion` | Objeto de valores por persona. Deja en `null` los datos desconocidos. |
 | `etiquetas` | Lista de términos para el buscador. Puede estar vacía. |
 | `fecha` | Fecha de incorporación en formato `AAAA-MM-DD`. |
-| `consejos`, `sustituciones`, `conservacion`, `variantes`, `alergenos`, `notas` | Listas opcionales de textos. Se ocultan si no contienen datos. |
+| `utensilios`, `consejos`, `sustituciones`, `conservacion`, `variantes`, `alergenos`, `notas` | Listas opcionales de textos. Se ocultan si no contienen datos. |
 
 ### Grupos, ingredientes y cantidades
 
@@ -71,8 +72,9 @@ Cada grupo contiene un nombre opcional `grupo` y una lista `items`. Usa un solo 
 | `id` | Identificador único en toda la receta, con el mismo formato que el slug. |
 | `nombre` | Ingrediente tal como debe aparecer en pantalla. |
 | `cantidad` | Número positivo para una persona o `null` para «al gusto». |
-| `cantidadMax` | Límite superior opcional para un intervalo lineal. Se multiplican ambos extremos. No se combina con cantidades fijas ni excepciones. |
+| `cantidadMax` | Límite superior opcional de un intervalo. Ambos extremos se multiplican salvo si `fijo` es verdadero. No admite excepciones. |
 | `unidad` | `g`, `kg`, `ml`, `l`, `unidad`, `cucharada`, `cucharadita`, `diente`, `pizca`, `hoja` o `al gusto`. |
+| `nota`, `porComensales` | Aclaración opcional y mensajes específicos por número de comensales, por ejemplo `{"1":"Cuece un huevo y utiliza la mitad."}`. |
 | `fijo` | Opcional. Con `true` mantiene la cantidad base. Por defecto se multiplica por el número de comensales. |
 | `excepciones` | Objeto opcional con cantidades finales para comensales concretos. Por ejemplo, `{"3": 2, "4": 2.5}` prevalece sobre ambas reglas para tres y cuatro personas. |
 
@@ -80,7 +82,7 @@ Cada grupo contiene un nombre opcional `grupo` y una lista `items`. Usa un solo 
 
 ### Pasos y nutrición
 
-Cada paso requiere `texto`. Para insertar una cantidad con unidad dentro del texto, escribe el identificador entre llaves, por ejemplo `{ingrediente}`. Se recalcula junto con la lista. Son opcionales `titulo`, `minutos` enteros, `temperatura` numérica en °C e `imagen` con las mismas reglas que la foto principal.
+Cada paso requiere `texto`. Para indicar un intervalo o aclarar cuándo empieza la cuenta, usa `tiempo` como texto en lugar de `minutos`. Para insertar una cantidad con unidad dentro del texto, escribe el identificador entre llaves, por ejemplo `{ingrediente}`. Se recalcula junto con la lista. Son opcionales `titulo`, `minutos` enteros, `temperatura` numérica en °C e `imagen` con las mismas reglas que la foto principal.
 
 En `nutricion`, `energia` se expresa en kcal. Se usan gramos para `proteinas`, `hidratos` (disponibles, sin fibra), `grasas`, `fibra`, `azucares`, `saturadas` y `sal`. Los cuatro primeros indicadores, incluida la energía, aparecen destacados si están disponibles. La ficha solo muestra los valores proporcionados. Un cero explícito es un valor válido.
 
@@ -88,4 +90,4 @@ En `nutricion`, `energia` se expresa en kcal. Se usan gramos para `proteinas`, `
 
 El nombre, subtítulo, categorías y vocabulario están en `assets/js/config.mjs`. Los colores, tipografías y medidas comunes están al principio de `assets/css/site.css`. `assets/js/model.mjs` centraliza la lectura, el resumen, la búsqueda y el escalado. El navegador solo descarga el índice para la portada y el JSON individual para cada ficha.
 
-La imagen de portada, la ilustración provisional y las imágenes de las nueve recetas iniciales se generaron con IA para esta web. Las imágenes de los platos ilustran una ración aproximada a partir de sus ingredientes y su preparación. Fraunces, DM Sans y Caveat se sirven localmente con sus licencias SIL Open Font License en `assets/fonts/`.
+La imagen de portada, la ilustración provisional y las imágenes de las diez primeras recetas se generaron con IA para esta web. Las imágenes de los platos ilustran una ración aproximada a partir de sus ingredientes y su preparación. Fraunces, DM Sans y Caveat se sirven localmente con sus licencias SIL Open Font License en `assets/fonts/`.

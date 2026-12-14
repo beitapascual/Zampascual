@@ -41,6 +41,9 @@ export function validate(r, filename) {
     const max = r[key + 'Max'];
     if (max != null) check(validMinutes(max) && max > r[key], 'Intervalo no válido en ' + key);
   }
+  for (const key of ['remojo', 'notaTiempo', 'notaNutricion']) {
+    check(r[key] == null || nonempty(r[key]), 'Texto no válido en ' + key);
+  }
   check(levels.includes(r.dificultad), 'Dificultad desconocida');
   check(r.comensales === 1, 'Las cantidades deben ser para una persona');
   check(/^\d{4}-\d\d-\d\d$/.test(r.fecha) && Number.isFinite(Date.parse(r.fecha)) &&
@@ -60,12 +63,17 @@ export function validate(r, filename) {
       ids.add(item.id);
       check(Object.hasOwn(units, item.unidad), 'Unidad desconocida en ' + item.id);
       check(item.fijo == null || typeof item.fijo === 'boolean', 'fijo debe ser booleano');
+      check(item.nota == null || nonempty(item.nota), 'Nota no válida en ' + item.id);
+      if (item.porComensales != null) {
+        check(record(item.porComensales) && Object.entries(item.porComensales).every(([n, text]) =>
+          /^[1-4]$/.test(n) && nonempty(text)), 'Notas por comensales no válidas en ' + item.id);
+      }
       const overrides = item.excepciones ?? {};
       check(record(overrides) && Object.entries(overrides).every(([n, v]) =>
         /^[1-4]$/.test(n) && positive(v)), 'Excepciones incorrectas en ' + item.id);
       if (item.cantidadMax != null) {
         check(positive(item.cantidadMax) && positive(item.cantidad) && item.cantidadMax > item.cantidad &&
-          !item.fijo && !Object.keys(overrides).length, 'Intervalo de cantidad incorrecto en ' + item.id);
+          !Object.keys(overrides).length, 'Intervalo de cantidad incorrecto en ' + item.id);
       }
       check(item.unidad === 'al gusto' ? item.cantidad == null && !Object.keys(overrides).length :
         positive(item.cantidad), 'Cantidad incorrecta en ' + item.id);
@@ -75,6 +83,7 @@ export function validate(r, filename) {
   for (const [i, step] of r.pasos.entries()) {
     check(record(step) && nonempty(step.texto), 'Paso sin instrucciones');
     check(step.titulo == null || typeof step.titulo === 'string', 'Título de paso no válido');
+    check(step.tiempo == null || (nonempty(step.tiempo) && step.minutos == null), 'Tiempo de paso no válido');
     check(step.minutos == null || validMinutes(step.minutos), 'Minutos de paso no válidos');
     check(step.temperatura == null || Number.isFinite(step.temperatura), 'Temperatura no válida');
     const text = step.texto.replace(/\{([^{}]+)\}/g, (_, id) => {

@@ -63,3 +63,16 @@ test('Los intervalos de cantidades escalan y los tiempos se conservan en las tar
   recipe.ingredientes[0].items[0].cantidadMax = 0.5;
   assert.throws(() => validate(recipe, 'muestra.json'));
 });
+
+test('Remojo separado, intervalos fijos por persona y notas según comensales', () => {
+  const r = { ...example(), remojo: '10–12 h', total: 70, totalMax: 90 };
+  const water = r.ingredientes[0].items[0];
+  Object.assign(water, { unidad: 'ml', cantidad: 250, cantidadMax: 300, fijo: true,
+    porComensales: { 4: '1–1,2 litros de referencia' } });
+  validate(r, 'muestra.json');
+  assert.equal(summary(r).remojo, '10–12 h');
+  assert.equal(totalDuration(summary(r)), '70–90 min');
+  for (const n of [1, 2, 3, 4]) assert.equal(quantity(water, n), '250–300 ml');
+  water.porComensales[5] = 'Fuera del selector';
+  assert.throws(() => validate(r, 'muestra.json'));
+});

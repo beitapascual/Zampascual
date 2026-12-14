@@ -62,3 +62,12 @@ input[type=checkbox]{width:21px;height:21px;flex:none;accent-color:var(--olive);
   .back{margin-bottom:20px}
   .actions{flex-wrap:wrap}
 }
+.soak{color:var(--clay);font-weight:650;margin:-6px 0 8px}
+.timing{font-size:.95rem;margin-bottom:20px}
+.ingredient-note:not(:empty){font-size:.92rem;margin:0 0 14px 31px;color:var(--olive)}
+.instruction .step-time{margin:0 0 10px}
+.instruction [data-step]{white-space:pre-line}
+@media(min-width:740px){
+  [data-extra="utensilios"]{columns:2;column-gap:44px}
+  [data-extra="utensilios"] li{break-inside:avoid}
+}

@@ -34,6 +34,7 @@ function card(recipe, saved) {
         <h3>${escape(recipe.nombre)}</h3>
         <p class="meta">${icon('clock')}${totalDuration(recipe)}
           ${icon('level')}${escape(recipe.dificultad)}</p>
+        ${recipe.remojo ? `<small>Más ${escape(recipe.remojo)} de remojo previo</small>` : ''}
       </div>
     </a>${favoriteButton(recipe, saved)}
   </article>`;

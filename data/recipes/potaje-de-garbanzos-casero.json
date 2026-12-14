@@ -1,0 +1,302 @@
+{
+  "id": "potaje-de-garbanzos-casero",
+  "slug": "potaje-de-garbanzos-casero",
+  "nombre": "Potaje de garbanzos casero en olla rápida",
+  "descripcion": "Potaje tradicional de garbanzos con patatas, zanahoria, espinacas y un sofrito casero de cebolla, ajo y tomate. Un guiso meloso, reconfortante y lleno de sabor, terminado con huevo cocido picado.",
+  "categorias": [
+    "Segundo plato"
+  ],
+  "imagen": "potaje-de-garbanzos-casero.webp",
+  "preparacion": 25,
+  "preparacionMax": 30,
+  "coccion": 33,
+  "coccionMax": 40,
+  "total": 70,
+  "totalMax": 90,
+  "remojo": "10–12 h",
+  "notaTiempo": "Cocina 18–20 min a presión y 15–20 min sin presión. Deja reposar 5–10 min. Parte de la preparación y del cocinado se realiza simultáneamente.",
+  "dificultad": "Media",
+  "comensales": 1,
+  "ingredientes": [
+    {
+      "grupo": "Cocción de los garbanzos",
+      "items": [
+        {
+          "id": "garbanzos",
+          "nombre": "Garbanzos secos",
+          "cantidad": 75,
+          "unidad": "g"
+        },
+        {
+          "id": "agua",
+          "nombre": "Agua caliente por persona (orientativo)",
+          "cantidad": 250,
+          "unidad": "ml",
+          "cantidadMax": 300,
+          "fijo": true,
+          "nota": "Ajusta el agua al mínimo de líquido y al límite de llenado para legumbres que indique el fabricante. Si es necesario, utiliza una olla más pequeña o prepara varias raciones.",
+          "porComensales": {
+            "4": "Como referencia para cuatro personas, 1–1,2 litros en total."
+          }
+        },
+        {
+          "id": "cebolla-coccion",
+          "nombre": "Cebolla pelada (aprox. 37,5 g por persona)",
+          "cantidad": 0.25,
+          "unidad": "unidad"
+        },
+        {
+          "id": "laurel",
+          "nombre": "Laurel (ajustable al gusto)",
+          "cantidad": 0.25,
+          "unidad": "hoja"
+        },
+        {
+          "id": "sal",
+          "nombre": "Sal",
+          "cantidad": null,
+          "unidad": "al gusto"
+        }
+      ]
+    },
+    {
+      "grupo": "Sofrito",
+      "items": [
+        {
+          "id": "cebolla-sofrito",
+          "nombre": "Cebolla mediana (aprox. 37,5 g por persona)",
+          "cantidad": 0.25,
+          "unidad": "unidad"
+        },
+        {
+          "id": "ajo",
+          "nombre": "Ajo",
+          "cantidad": 0.5,
+          "unidad": "diente"
+        },
+        {
+          "id": "tomate",
+          "nombre": "Tomate maduro (aprox. 60 g por persona)",
+          "cantidad": 0.5,
+          "unidad": "unidad"
+        },
+        {
+          "id": "pimenton",
+          "nombre": "Pimentón dulce",
+          "cantidad": 0.25,
+          "unidad": "cucharadita"
+        },
+        {
+          "id": "comino",
+          "nombre": "Comino molido (opcional, una pizca pequeña)",
+          "cantidad": null,
+          "unidad": "al gusto"
+        },
+        {
+          "id": "aceite",
+          "nombre": "Aceite de oliva virgen extra (aprox. 13 ml por persona)",
+          "cantidad": 12,
+          "unidad": "g"
+        }
+      ]
+    },
+    {
+      "grupo": "Verduras para el guiso",
+      "items": [
+        {
+          "id": "patata",
+          "nombre": "Patata pelada (aprox. media patata mediana por persona)",
+          "cantidad": 75,
+          "unidad": "g"
+        },
+        {
+          "id": "zanahoria",
+          "nombre": "Zanahoria (aprox. un cuarto por persona)",
+          "cantidad": 25,
+          "unidad": "g"
+        },
+        {
+          "id": "col",
+          "nombre": "Col (opcional, aprox. 20 g por persona)",
+          "cantidad": 0.5,
+          "unidad": "hoja"
+        },
+        {
+          "id": "espinacas",
+          "nombre": "Espinacas cocidas de bote, pesadas después de escurrirlas",
+          "cantidad": 60,
+          "unidad": "g"
+        }
+      ]
+    },
+    {
+      "grupo": "Guarnición",
+      "items": [
+        {
+          "id": "huevo",
+          "nombre": "Huevo cocido",
+          "cantidad": 0.5,
+          "unidad": "unidad",
+          "porComensales": {
+            "1": "Cuece un huevo entero y utiliza solo la mitad.",
+            "3": "Cuece dos huevos y utiliza uno y medio."
+          }
+        }
+      ]
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Poner los garbanzos en remojo la noche anterior",
+      "tiempo": "10–12 horas.",
+      "texto": "Pesa los garbanzos en seco según el número de comensales.\n\nRevisa los garbanzos y retira cualquier piedrecita, impureza o garbanzo en mal estado. Colócalos en un colador y enjuágalos bajo el grifo.\n\nIntroduce los garbanzos en un recipiente amplio. Añade abundante agua fría, aproximadamente tres veces el volumen de los garbanzos, de manera que queden completamente cubiertos y tengan espacio suficiente para aumentar de tamaño.\n\nDeja el recipiente tapado en el frigorífico durante 10–12 horas.\n\nDurante el remojo, los garbanzos absorberán agua y aumentarán considerablemente de volumen."
+    },
+    {
+      "titulo": "Escurrir los garbanzos y preparar la cebolla",
+      "texto": "Al día siguiente, vierte los garbanzos en un colador y desecha el agua del remojo.\n\nEnjuágalos de nuevo bajo el grifo y deja que escurran durante unos segundos.\n\nRetira la piel seca exterior de la cebolla que utilizarás para la cocción. Corta únicamente los extremos necesarios para eliminar las raíces y las partes secas.\n\nPara cuatro personas, utiliza una cebolla entera sin trocear. Para menos personas, utiliza la porción correspondiente procurando mantenerla en una sola pieza."
+    },
+    {
+      "titulo": "Introducir los ingredientes en la olla rápida",
+      "texto": "Calienta agua en un cazo o hervidor hasta que esté bien caliente.\n\nIntroduce los garbanzos escurridos en la olla rápida junto con la cebolla pelada, el laurel y una pequeña cantidad de sal.\n\nAñade el agua caliente hasta cubrir los garbanzos, dejando aproximadamente dos o tres dedos de agua por encima.\n\nComprueba que se respeta el nivel mínimo de líquido y el límite máximo específico para legumbres indicado por el fabricante. Habitualmente, este límite es la mitad de la capacidad de la olla o incluso menos en determinados modelos.\n\nNo utilices únicamente la marca MAX general como referencia, ya que las legumbres pueden expandirse y generar espuma durante la cocción."
+    },
+    {
+      "titulo": "Cerrar la olla y alcanzar la presión de cocción",
+      "texto": "Antes de cerrar la olla, comprueba que la junta de goma está correctamente colocada y que las válvulas están limpias y libres de obstrucciones.\n\nColoca la tapa siguiendo las instrucciones del fabricante.\n\nEn la olla rápida utilizada habitualmente en casa, cierra la tapa hasta escuchar el clic de seguridad y gira la ruleta azul hasta la posición número 2.\n\nColoca la olla sobre el fuego y selecciona una potencia alta, aproximadamente 8–9 en una placa de inducción o vitrocerámica con nueve niveles.\n\nEspera hasta que el indicador confirme que se ha alcanzado la presión de cocción seleccionada. En vuestra olla, el pivote central se eleva y la válvula puede comenzar a liberar un hilo de vapor, según su funcionamiento.\n\nSi utilizas otro modelo de olla, sigue sus indicadores e instrucciones particulares."
+    },
+    {
+      "titulo": "Cocer los garbanzos a presión",
+      "tiempo": "18–20 minutos desde que se alcanza la presión.",
+      "texto": "Una vez alcanzada la presión de trabajo, reduce la potencia del fuego a un nivel medio-bajo, aproximadamente 3–4 de 9.\n\nEn ese momento comienza a contar los 18–20 minutos de cocción.\n\nAjusta ligeramente la potencia si fuese necesario para mantener la presión estable, siguiendo las indicaciones del fabricante.\n\nNo es necesario que salga una gran cantidad de vapor de manera continua.\n\nNo intentes abrir la tapa durante la cocción ni dejes la olla funcionando sin supervisión.\n\nEl tiempo indicado corresponde a la olla y los garbanzos utilizados habitualmente en casa. Puede variar según el modelo, la variedad de garbanzo y el tiempo de remojo.\n\nMientras se cuecen los garbanzos, aprovecha para preparar el sofrito, las verduras y los huevos."
+    },
+    {
+      "titulo": "Preparar los ingredientes del sofrito",
+      "texto": "Pela la cebolla destinada al sofrito.\n\nCórtala por la mitad y coloca la superficie plana sobre la tabla para evitar que se mueva. Córtala primero en tiras finas y después transversalmente hasta obtener dados pequeños, de aproximadamente 3–5 mm.\n\nPela los dientes de ajo retirando la piel exterior. Córtalos en láminas finas y después pícalos en trozos muy pequeños.\n\nLava los tomates bajo el grifo y córtalos por la mitad.\n\nRalla la pulpa de los tomates utilizando un rallador, sujetándolos por la parte de la piel. Detente cuando solamente quede la piel.\n\nDesecha la piel y reserva el tomate rallado junto con su jugo.\n\nTambién puedes triturar los tomates si prefieres utilizar una batidora."
+    },
+    {
+      "titulo": "Pochar la cebolla",
+      "tiempo": "7–8 minutos aproximadamente.",
+      "texto": "Coloca una sartén sobre el fuego y añade el aceite de oliva virgen extra correspondiente al número de comensales.\n\nCalienta el aceite a fuego medio-suave, aproximadamente 4–5 de 9, durante unos segundos. No dejes que llegue a humear.\n\nAñade la cebolla picada y una pequeña pizca de sal.\n\nRemueve con una espátula para repartir el aceite.\n\nCocina durante 7–8 minutos, removiendo periódicamente para evitar que se pegue.\n\nLa cebolla estará pochada cuando haya perdido su aspecto blanco opaco, esté blanda y tenga un color ligeramente transparente.\n\nNo debe quedar crujiente ni excesivamente dorada.\n\nSi empieza a pegarse antes de estar tierna, reduce el fuego y añade una cucharada de agua."
+    },
+    {
+      "titulo": "Incorporar el ajo",
+      "tiempo": "1 minuto.",
+      "texto": "Añade el ajo picado a la sartén donde está la cebolla pochada.\n\nRemueve para distribuirlo por toda la mezcla.\n\nCocina durante aproximadamente un minuto a fuego medio-suave.\n\nEl ajo debe desprender su aroma, pero no adquirir un color marrón oscuro, ya que podría aportar un sabor amargo al guiso."
+    },
+    {
+      "titulo": "Incorporar el tomate y reducir el sofrito",
+      "tiempo": "5–8 minutos aproximadamente.",
+      "texto": "Añade el tomate rallado a la sartén junto con el ajo y la cebolla.\n\nRemueve bien para integrar todos los ingredientes.\n\nCocina a fuego medio, sin tapar la sartén, para facilitar la evaporación del exceso de agua.\n\nRemueve cada uno o dos minutos para evitar que el tomate se adhiera al fondo.\n\nEl sofrito estará listo cuando el tomate haya perdido gran parte de su líquido, tenga una textura espesa y presente un color rojo más intenso.\n\nAl pasar la espátula por el fondo de la sartén, debería quedar un pequeño surco visible durante unos instantes.\n\nSi todavía está muy líquido, prolonga la cocción unos minutos más."
+    },
+    {
+      "titulo": "Añadir el pimentón y el comino",
+      "texto": "Retira la sartén del fuego o apaga la placa y apártala de la zona caliente.\n\nAñade el pimentón dulce y, si deseas utilizarlo, una pequeña pizca de comino molido.\n\nRemueve durante unos 10 segundos para que las especias se integren con el sofrito aprovechando el calor residual.\n\nEs importante añadir el pimentón fuera del fuego directo, ya que puede quemarse rápidamente y dar un sabor amargo.\n\nReserva el sofrito en la propia sartén."
+    },
+    {
+      "titulo": "Preparar las patatas, la zanahoria, la col y las espinacas",
+      "texto": "Lava las patatas, la zanahoria y la col bajo agua corriente.\n\nPela las patatas con un pelador o un cuchillo pequeño. Retira cualquier parte verde o deteriorada y desecha las patatas muy verdes o muy brotadas.\n\nPara cascar las patatas, introduce ligeramente el cuchillo en una patata y, antes de completar el corte, realiza una pequeña palanca para romper el trozo.\n\nHazlo sobre la tabla, sin orientar el cuchillo hacia la mano.\n\nObtendrás trozos irregulares en lugar de dados completamente lisos. Procura que tengan aproximadamente 2–3 cm de tamaño.\n\nEsta técnica favorece la liberación de almidón durante la cocción, ayudando a espesar el caldo.\n\nPela la zanahoria, retira los extremos y córtala transversalmente en rodajas de aproximadamente 5 mm de grosor.\n\nSi vas a utilizar col, separa las hojas necesarias, retira las partes más duras del nervio central y córtalas en tiras finas.\n\nAbre el bote de espinacas cocidas y vierte su contenido en un colador. Presiona suavemente con una cuchara para eliminar el exceso de líquido.\n\nReserva cada verdura hasta el momento de incorporarla."
+    },
+    {
+      "titulo": "Cocer los huevos",
+      "tiempo": "10–11 minutos de cocción.",
+      "texto": "Coloca los huevos en un cazo pequeño y añade agua fría hasta cubrirlos completamente.\n\nPon el cazo a fuego medio-alto y espera hasta que el agua comience a hervir.\n\nCuando empiece a hervir, reduce ligeramente la potencia para mantener un hervor suave y comienza a contar 10–11 minutos.\n\nUna vez transcurrido el tiempo, apaga el fuego.\n\nRetira los huevos con cuidado utilizando una cuchara y colócalos en un recipiente con agua fría durante aproximadamente cinco minutos. Esto detendrá la cocción y facilitará el pelado.\n\nGolpea suavemente la cáscara contra una superficie limpia para agrietarla.\n\nRetira toda la cáscara y comprueba que no quedan pequeños fragmentos adheridos.\n\nCorta los huevos cocidos primero por la mitad y después en pequeños trozos.\n\nReserva en el frigorífico si todavía falta tiempo para servir el potaje."
+    },
+    {
+      "titulo": "Despresurizar y abrir la olla rápida",
+      "texto": "Cuando hayan transcurrido los 18–20 minutos de cocción a presión, apaga el fuego.\n\nDeja que la olla pierda presión de forma natural.\n\nNo abras la tapa mientras el indicador de presión permanezca elevado.\n\nAl tratarse de legumbres, es preferible evitar la liberación rápida de vapor, ya que el caldo puede generar espuma y salir por la válvula. Utiliza exclusivamente los métodos de despresurización admitidos por el fabricante.\n\nEspera hasta que el pivote haya bajado completamente y el mecanismo de seguridad permita abrir la olla.\n\nNunca fuerces la tapa.\n\nUna vez abierta, inclínala alejándola de tu cara para evitar quemaduras por el vapor residual.\n\nConserva todo el caldo de cocción.\n\nRetira un garbanzo con una cuchara, deja que se enfríe ligeramente y comprueba su textura.\n\nDebe estar tierno o casi tierno. Si continúa muy duro, prolonga su cocción siguiendo las instrucciones de la olla antes de añadir las patatas."
+    },
+    {
+      "titulo": "Triturar la cebolla de la cocción (opcional)",
+      "texto": "Retira la hoja de laurel de la olla.\n\nCon ayuda de una cuchara, extrae la cebolla que se ha cocido junto a los garbanzos.\n\nIntroduce la cebolla en el vaso de una batidora de mano y añade un pequeño cucharón del caldo de cocción.\n\nEspera a que la mezcla deje de estar hirviendo.\n\nIntroduce completamente el cabezal de la batidora en el líquido antes de encenderla para evitar salpicaduras.\n\nTritura hasta obtener una mezcla homogénea, sin trozos grandes de cebolla.\n\nDevuelve esta mezcla a la olla y remueve suavemente.\n\nEste paso permite aprovechar la cebolla y conseguir un caldo más espeso y cremoso sin añadir harina ni nata.\n\nSi prefieres no triturarla, puedes trocear la cebolla y devolverla directamente al guiso."
+    },
+    {
+      "titulo": "Incorporar el sofrito y las verduras",
+      "texto": "Vierte todo el sofrito de cebolla, ajo, tomate y especias en la olla donde se encuentran los garbanzos y su caldo.\n\nPara aprovechar el sofrito adherido a la sartén, añade un pequeño cucharón del caldo de los garbanzos, remueve y devuelve el contenido a la olla.\n\nAñade las patatas cascadas, la zanahoria en rodajas y la col, si has decidido utilizarla.\n\nRemueve cuidadosamente para repartir todos los ingredientes.\n\nComprueba que el líquido cubre las verduras.\n\nSi falta caldo, añade un poco de agua caliente. Hazlo gradualmente para evitar que el potaje quede demasiado líquido."
+    },
+    {
+      "titulo": "Realizar la segunda cocción sin presión",
+      "tiempo": "15–20 minutos aproximadamente.",
+      "texto": "Coloca de nuevo la olla sobre el fuego, esta vez sin cerrar la tapa de presión.\n\nSelecciona una potencia media, aproximadamente 5–6 de 9.\n\nEspera hasta que el guiso comience a hervir suavemente.\n\nDesde ese momento, cocina durante 15–20 minutos.\n\nMantén un hervor moderado. No debe hervir violentamente, ya que los garbanzos podrían romperse y el caldo evaporarse demasiado rápido.\n\nRemueve con suavidad cada pocos minutos, procurando no aplastar los garbanzos ni las patatas.\n\nTranscurridos 15 minutos, pincha uno de los trozos de patata con un cuchillo o tenedor.\n\nSi entra fácilmente hasta el centro, la patata está cocinada. Si notas resistencia, continúa la cocción durante unos minutos más.\n\nComprueba también que la zanahoria y los garbanzos estén completamente tiernos."
+    },
+    {
+      "titulo": "Incorporar las espinacas",
+      "tiempo": "2–3 minutos.",
+      "texto": "Cuando las patatas y el resto de las verduras estén prácticamente cocinados, añade las espinacas de bote previamente escurridas.\n\nSi están muy compactadas, sepáralas ligeramente con un tenedor antes de introducirlas.\n\nMezcla con suavidad para distribuirlas por todo el potaje.\n\nCocina durante los últimos 2–3 minutos.\n\nComo las espinacas ya están cocidas, únicamente necesitan calentarse e integrarse con el resto de los ingredientes."
+    },
+    {
+      "titulo": "Ajustar la sal y la consistencia",
+      "texto": "Prueba una pequeña cucharada de caldo, dejando que se enfríe antes de probarla.\n\nAñade sal si fuese necesario, poco a poco, removiendo y volviendo a probar después de cada incorporación.\n\nEl potaje debe tener un caldo ligeramente espeso y meloso, pero conservar suficiente líquido para poder comerlo con cuchara.\n\nSi está demasiado espeso, añade un poco de agua caliente y mezcla suavemente.\n\nSi está demasiado líquido, deja que hierva unos minutos adicionales sin tapa.\n\nTambién puedes aplastar dos o tres trozos de patata y algunos garbanzos contra la pared de la olla y mezclarlos con el caldo."
+    },
+    {
+      "titulo": "Dejar reposar el potaje",
+      "tiempo": "5–10 minutos.",
+      "texto": "Apaga el fuego y retira la olla de la zona caliente.\n\nDeja reposar el potaje durante 5–10 minutos, con una tapa convencional colocada encima sin cerrar el mecanismo de presión.\n\nDurante este tiempo, los sabores terminarán de integrarse y el caldo adquirirá una consistencia ligeramente más espesa."
+    },
+    {
+      "titulo": "Servir con el huevo cocido",
+      "texto": "Utiliza un cucharón para repartir el potaje en platos hondos.\n\nProcura que todas las raciones contengan una proporción similar de garbanzos, verduras y caldo.\n\nDistribuye el huevo cocido picado sobre cada plato, utilizando aproximadamente medio huevo por persona.\n\nSirve bien caliente."
+    }
+  ],
+  "nutricion": {
+    "energia": 550,
+    "proteinas": 23,
+    "hidratos": 60,
+    "grasas": 20,
+    "fibra": 15
+  },
+  "notaNutricion": "Estimaciones calculadas considerando los garbanzos en seco, las verduras, el huevo y el aceite del sofrito. Pueden variar según el tamaño de las verduras, la cantidad de aceite y los productos utilizados.",
+  "utensilios": [
+    "Olla rápida con tapa y válvula de presión.",
+    "Recipiente grande para el remojo.",
+    "Sartén mediana.",
+    "Cazo pequeño para cocer los huevos.",
+    "Tabla de cortar.",
+    "Cuchillo de cocina.",
+    "Pelador de verduras.",
+    "Rallador.",
+    "Colador.",
+    "Espátula o cuchara de madera.",
+    "Batidora de mano y vaso de batidora.",
+    "Cucharón.",
+    "Jarra medidora.",
+    "Báscula de cocina."
+  ],
+  "consejos": [
+    "Cascar las patatas en lugar de cortarlas en dados regulares ayuda a espesar el caldo.",
+    "Triturar la cebolla cocida aporta cremosidad sin necesidad de añadir harina o nata.",
+    "No dejes que el ajo se dore excesivamente ni que el pimentón se queme.",
+    "Añade las espinacas al final para evitar una cocción innecesariamente prolongada.",
+    "Conserva todo el caldo de cocción de los garbanzos.",
+    "El tiempo de cocción a presión empieza cuando la olla alcanza la presión de trabajo, no cuando se enciende el fuego.",
+    "La potencia del fuego y los tiempos de cocción son orientativos y pueden variar según la olla utilizada.",
+    "Para cocinar una sola ración, puede resultar más práctico preparar dos o cuatro y conservar las restantes, especialmente si la olla rápida es grande."
+  ],
+  "conservacion": [
+    "Si sobra potaje, repártelo en recipientes herméticos poco profundos para facilitar su enfriamiento. Refrigéralo lo antes posible y nunca después de haber permanecido más de dos horas a temperatura ambiente.",
+    "Conservar en el frigorífico durante un máximo orientativo de 2–3 días.",
+    "Es preferible conservar el huevo cocido por separado y añadirlo justo antes de servir.",
+    "Durante el enfriamiento, los garbanzos y las patatas absorberán parte del caldo, por lo que el potaje quedará más espeso.",
+    "Para recalentarlo, introduce la ración en un cazo, añade un chorrito de agua o caldo y calienta a fuego suave, removiendo periódicamente. Asegúrate de que toda la ración alcanza al menos 70 °C durante dos minutos.",
+    "También puede congelarse, preferiblemente sin el huevo cocido. La patata puede cambiar ligeramente de textura tras la descongelación.",
+    "Descongela en el frigorífico y recalienta completamente antes de consumir."
+  ],
+  "alergenos": [
+    "Huevo."
+  ],
+  "variantes": [
+    "Sin col: omitir las hojas de col sin modificar el resto de la elaboración.",
+    "Sin comino: mantener únicamente el pimentón como especia principal.",
+    "Versión vegana: eliminar la guarnición de huevo cocido. Los valores nutricionales deberán ajustarse.",
+    "Caldo más espeso: triturar parte de los garbanzos y las patatas con un poco de caldo y devolverlos a la olla."
+  ],
+  "etiquetas": [
+    "Cocina tradicional",
+    "legumbres",
+    "verduras",
+    "olla rápida",
+    "plato de cuchara",
+    "plato único",
+    "comida casera",
+    "vegetariano"
+  ],
+  "fecha": "2026-12-14"
+}

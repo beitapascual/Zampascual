@@ -19,7 +19,7 @@ const number = new Intl.NumberFormat('es-ES');
 function presentation(r) {
   const details = [
     ['Preparación', duration(r.preparacion, r.preparacionMax)], ['Cocción', duration(r.coccion, r.coccionMax)],
-    ['Total', totalDuration(r)], ['Dificultad', r.dificultad],
+    [r.remojo ? 'Total sin remojo' : 'Total', totalDuration(r)], ['Dificultad', r.dificultad],
   ];
   return `<div class="presentation">
     <div class="cover">${photo(r.imagen, r.nombre, false)}</div>
@@ -29,6 +29,8 @@ function presentation(r) {
       <p class="description">${escape(r.descripcion)}</p>
       <dl class="facts">${details.map(([label, value]) =>
         `<div><dt>${label}</dt><dd>${escape(value)}</dd></div>`).join('')}</dl>
+      ${r.remojo ? `<p class="soak">Remojo previo de ${escape(r.remojo)}</p>` : ''}
+      ${r.notaTiempo ? `<p class="timing">${escape(r.notaTiempo)}</p>` : ''}
       <div class="actions">
         <button class="pill" id="share">${icon('share')}Copiar enlace</button>
         ${favoriteButton(r, favorites().has(r.id))}
@@ -51,7 +53,9 @@ function ingredients(groups) {
       ${group.grupo ? `<h3>${escape(group.grupo)}</h3>` : ''}
       <ul>${group.items.map(item => `<li><label class="item"><input type="checkbox">
         <span>${escape(item.nombre)}</span><strong data-quantity="${escape(item.id)}"></strong>
-      </label></li>`).join('')}</ul>`).join('')}
+      </label>
+      ${item.nota || item.porComensales ? `<p class="ingredient-note" data-note="${escape(item.id)}" aria-live="polite"></p>` : ''}
+      </li>`).join('')}</ul>`).join('')}
   </section>`;
 }
 
@@ -63,6 +67,7 @@ function preparation(steps) {
       <span class="index">${index + 1}</span>
       <span class="instruction">
         ${step.titulo ? `<strong>${escape(step.titulo)}</strong>` : ''}
+        ${step.tiempo ? `<small class="step-time">${escape(step.tiempo)}</small>` : ''}
         <span data-step="${index}"></span>
         ${meta.length ? `<small>${escape(meta.join(' · '))}</small>` : ''}
         ${step.imagen ? photo(step.imagen, step.titulo || 'Paso ' + (index + 1)) : ''}
@@ -72,7 +77,7 @@ function preparation(steps) {
   }).join('')}</ol></section>`;
 }
 
-function nutrition(values) {
+function nutrition(values, note) {
   const fields = Object.keys(nutrients).filter(key => values?.[key] != null);
   if (!fields.length) return '';
   return `<section class="nutrition">
@@ -83,13 +88,13 @@ function nutrition(values) {
       return `<div class="${main ? 'highlight' : ''}"><dt>${nutrients[key]}</dt>
         <dd>${number.format(values[key])} ${key === 'energia' ? 'kcal' : 'g'}</dd></div>`;
     }).join('')}</dl>
-    <p>Los valores son aproximados y pueden variar según los ingredientes utilizados y el método de preparación.</p>
+    <p>${escape(note || 'Los valores son aproximados y pueden variar según los ingredientes utilizados y el método de preparación.')}</p>
   </section>`;
 }
 
 function additional(recipe) {
   return Object.entries(extras).filter(([key]) => recipe[key]?.length).map(([key, title]) =>
-    `<section class="extra"><h2>${title}</h2><ul>${recipe[key].map(text =>
+    `<section class="extra"><h2>${title}</h2><ul data-extra="${key}">${recipe[key].map(text =>
       `<li>${escape(text)}</li>`).join('')}</ul></section>`).join('');
 }
 
@@ -97,12 +102,16 @@ function render(recipe) {
   document.title = recipe.nombre + ' · ' + site.title;
   article.innerHTML = presentation(recipe) +
     `<div class="method">${ingredients(recipe.ingredientes)}${preparation(recipe.pasos)}</div>` +
-    nutrition(recipe.nutricion) + additional(recipe);
+    nutrition(recipe.nutricion, recipe.notaNutricion) + additional(recipe);
   const items = new Map(recipe.ingredientes.flatMap(group => group.items.map(item => [item.id, item])));
   function scale() {
     const people = Number($('input[name="people"]:checked').value);
     for (const el of article.querySelectorAll('[data-quantity]')) {
       el.textContent = quantity(items.get(el.dataset.quantity), people);
+    }
+    for (const el of article.querySelectorAll('[data-note]')) {
+      const item = items.get(el.dataset.note);
+      el.textContent = [item.porComensales?.[people], item.nota].filter(Boolean).join(' ');
     }
     for (const el of article.querySelectorAll('[data-step]')) {
       el.textContent = instructions(recipe.pasos[el.dataset.step].texto, items, people);

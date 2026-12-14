@@ -24,7 +24,7 @@ export async function loadRecipe(slug) {
 export function summary(recipe) {
   const { id, slug, nombre, categorias, imagen, preparacion, coccion, total, totalMax, dificultad, etiquetas, fecha } = recipe;
   const ingredientes = recipe.ingredientes.flatMap(group => group.items.map(item => item.nombre));
-  return { id, slug, nombre, categorias, imagen, preparacion, coccion, total, totalMax, dificultad, etiquetas, fecha, ingredientes };
+  return { id, slug, nombre, categorias, imagen, preparacion, coccion, total, totalMax, remojo: recipe.remojo, dificultad, etiquetas, fecha, ingredientes };
 }
 
 const normalize = text => text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
@@ -48,9 +48,10 @@ export function duration(minutes, max) {
 const decimal = new Intl.NumberFormat('es-ES', { maximumFractionDigits: 3 });
 export function quantity(item, people) {
   if (item.unidad === 'al gusto') return 'al gusto';
-  const value = item.excepciones?.[people] ?? item.cantidad * (item.fijo ? 1 : people);
+  const factor = item.fijo ? 1 : people;
+  const value = item.excepciones?.[people] ?? item.cantidad * factor;
   if (item.cantidadMax != null) {
-    return decimal.format(value) + '–' + decimal.format(item.cantidadMax * people) + ' ' + units[item.unidad];
+    return decimal.format(value) + '–' + decimal.format(item.cantidadMax * factor) + ' ' + units[item.unidad];
   }
   const fraction = { 125: '⅛', 250: '¼', 333: '⅓', 375: '⅜', 500: '½', 667: '⅔', 750: '¾' }[Math.round((value % 1) * 1000)];
   const countable = item.unidad !== units[item.unidad];
