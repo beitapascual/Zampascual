@@ -16,6 +16,7 @@ export const nutrients = {
   fibra: 'Fibra', azucares: 'Azúcares', saturadas: 'Grasas saturadas', sal: 'Sal',
 };
 export const extras = {
+  utensilios: 'Utensilios necesarios',
   consejos: 'Consejos', sustituciones: 'Sustituciones', conservacion: 'Conservación',
   variantes: 'Variantes', alergenos: 'Alérgenos orientativos', notas: 'Notas de familia',
 };

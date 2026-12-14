@@ -240,6 +240,50 @@
     ]
   },
   {
+    "id": "potaje-de-garbanzos-casero",
+    "slug": "potaje-de-garbanzos-casero",
+    "nombre": "Potaje de garbanzos casero en olla rápida",
+    "categorias": [
+      "Segundo plato"
+    ],
+    "imagen": "potaje-de-garbanzos-casero.webp",
+    "preparacion": 25,
+    "coccion": 33,
+    "total": 70,
+    "totalMax": 90,
+    "remojo": "10–12 h",
+    "dificultad": "Media",
+    "etiquetas": [
+      "Cocina tradicional",
+      "legumbres",
+      "verduras",
+      "olla rápida",
+      "plato de cuchara",
+      "plato único",
+      "comida casera",
+      "vegetariano"
+    ],
+    "fecha": "2026-12-14",
+    "ingredientes": [
+      "Garbanzos secos",
+      "Agua caliente por persona (orientativo)",
+      "Cebolla pelada (aprox. 37,5 g por persona)",
+      "Laurel (ajustable al gusto)",
+      "Sal",
+      "Cebolla mediana (aprox. 37,5 g por persona)",
+      "Ajo",
+      "Tomate maduro (aprox. 60 g por persona)",
+      "Pimentón dulce",
+      "Comino molido (opcional, una pizca pequeña)",
+      "Aceite de oliva virgen extra (aprox. 13 ml por persona)",
+      "Patata pelada (aprox. media patata mediana por persona)",
+      "Zanahoria (aprox. un cuarto por persona)",
+      "Col (opcional, aprox. 20 g por persona)",
+      "Espinacas cocidas de bote, pesadas después de escurrirlas",
+      "Huevo cocido"
+    ]
+  },
+  {
     "id": "tostas-queso-cabra-cebolla-caramelizada",
     "slug": "tostas-queso-cabra-cebolla-caramelizada",
     "nombre": "Tostas de queso de cabra, cebolla caramelizada y nueces",
