@@ -88,4 +88,4 @@ En `nutricion`, `energia` se expresa en kcal. Se usan gramos para `proteinas`, `
 
 El nombre, subtítulo, categorías y vocabulario están en `assets/js/config.mjs`. Los colores, tipografías y medidas comunes están al principio de `assets/css/site.css`. `assets/js/model.mjs` centraliza la lectura, el resumen, la búsqueda y el escalado. El navegador solo descarga el índice para la portada y el JSON individual para cada ficha.
 
-La imagen de portada y la ilustración son recursos generados para esta web. No representan recetas incorporadas a la colección. Fraunces, DM Sans y Caveat se sirven localmente con sus licencias SIL Open Font License en `assets/fonts/`.
+La imagen de portada, la ilustración provisional y las imágenes de las nueve recetas iniciales se generaron con IA para esta web. Las imágenes de los platos ilustran una ración aproximada a partir de sus ingredientes y su preparación. Fraunces, DM Sans y Caveat se sirven localmente con sus licencias SIL Open Font License en `assets/fonts/`.
