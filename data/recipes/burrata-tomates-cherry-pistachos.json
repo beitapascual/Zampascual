@@ -1,0 +1,117 @@
+{
+  "id": "burrata-tomates-cherry-pistachos",
+  "slug": "burrata-tomates-cherry-pistachos",
+  "nombre": "Burrata con tomates cherry, albahaca y pistachos",
+  "descripcion": "Entrante fresco de burrata cremosa, tomates cherry, albahaca, pistachos y aceite de oliva.",
+  "categorias": [
+    "Primer plato"
+  ],
+  "imagen": null,
+  "preparacion": 10,
+  "coccion": 0,
+  "total": 10,
+  "dificultad": "Fácil",
+  "comensales": 1,
+  "ingredientes": [
+    {
+      "grupo": "",
+      "items": [
+        {
+          "id": "burrata",
+          "nombre": "Burrata escurrida (media pieza de 125 g por persona como entrante)",
+          "cantidad": 62.5,
+          "unidad": "g"
+        },
+        {
+          "id": "tomates",
+          "nombre": "Tomates cherry",
+          "cantidad": 125,
+          "unidad": "g"
+        },
+        {
+          "id": "pistachos",
+          "nombre": "Pistachos pelados, preferiblemente sin sal",
+          "cantidad": 10,
+          "unidad": "g"
+        },
+        {
+          "id": "aceite",
+          "nombre": "Aceite de oliva virgen extra",
+          "cantidad": 5,
+          "unidad": "g"
+        },
+        {
+          "id": "albahaca",
+          "nombre": "Albahaca fresca",
+          "cantidad": 3,
+          "unidad": "hoja",
+          "cantidadMax": 4
+        },
+        {
+          "id": "sal",
+          "nombre": "Sal y pimienta negra",
+          "cantidad": null,
+          "unidad": "al gusto"
+        }
+      ]
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Prepara los tomates",
+      "texto": "Lávalos bajo el grifo, escúrrelos y sécalos. Corta cada tomate en dos o cuatro partes según su tamaño y ponlos en un bol."
+    },
+    {
+      "titulo": "Aliña los tomates",
+      "texto": "Añade parte del aceite, una pizca de sal y pimienta negra. Remueve suavemente para repartir el aliño y deja reposar 3–5 minutos mientras preparas el queso."
+    },
+    {
+      "titulo": "Prepara los pistachos",
+      "texto": "Si tienen cáscara, retírala antes de pesar. Pon los pistachos sobre la tabla y pícalos en trozos pequeños, sin convertirlos en polvo."
+    },
+    {
+      "titulo": "Prepara la albahaca",
+      "texto": "Separa las hojas del tallo, lávalas con cuidado y sécalas con papel de cocina. Puedes dejarlas enteras si son pequeñas o partirlas con las manos."
+    },
+    {
+      "titulo": "Escurre la burrata",
+      "texto": "Abre el envase justo antes de servir. Retira el líquido de conservación con un colador o cuchara y coloca el queso sobre un plato. Si necesitas media pieza, córtala con cuidado para no perder la crema interior. Para varios comensales puedes servir piezas enteras en una fuente común y dividirlas en la mesa."
+    },
+    {
+      "titulo": "Monta el plato",
+      "texto": "Coloca los tomates alrededor de la burrata y vierte sus jugos sobre la fuente. Reparte los pistachos y las hojas de albahaca, añade el aceite restante y un poco de pimienta."
+    },
+    {
+      "titulo": "Sirve",
+      "texto": "Abre la burrata con un cuchillo para dejar visible su centro cremoso y mezcla cada bocado con los tomates. Sirve inmediatamente."
+    }
+  ],
+  "nutricion": {
+    "energia": 285,
+    "proteinas": 10,
+    "hidratos": 6,
+    "grasas": 24,
+    "fibra": 3
+  },
+  "consejos": [
+    "Utensilios. Tabla, cuchillo, colador, bol y plato hondo o fuente.",
+    "Una burrata de 125 g sirve como entrante para dos personas con estas proporciones.",
+    "Si prefieres una entera por persona, modifica las cantidades y recalcula los valores.",
+    "Puedes acompañarla de pan, pero no está incluido en la ficha nutricional."
+  ],
+  "conservacion": [
+    "Mantén la burrata refrigerada, sigue la fecha y las instrucciones de su envase, y consume el plato recién preparado o dentro del mismo día si permanece en frío."
+  ],
+  "alergenos": [
+    "Leche y frutos de cáscara (pistachos).",
+    "Revisa las etiquetas comerciales de los productos utilizados."
+  ],
+  "etiquetas": [
+    "ensalada",
+    "burrata",
+    "tomates",
+    "entrante",
+    "sin horno"
+  ],
+  "fecha": "2026-12-14"
+}

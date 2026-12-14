@@ -22,9 +22,9 @@ export async function loadRecipe(slug) {
 }
 
 export function summary(recipe) {
-  const { id, slug, nombre, categorias, imagen, preparacion, coccion, dificultad, etiquetas, fecha } = recipe;
+  const { id, slug, nombre, categorias, imagen, preparacion, coccion, total, totalMax, dificultad, etiquetas, fecha } = recipe;
   const ingredientes = recipe.ingredientes.flatMap(group => group.items.map(item => item.nombre));
-  return { id, slug, nombre, categorias, imagen, preparacion, coccion, dificultad, etiquetas, fecha, ingredientes };
+  return { id, slug, nombre, categorias, imagen, preparacion, coccion, total, totalMax, dificultad, etiquetas, fecha, ingredientes };
 }
 
 const normalize = text => text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
@@ -35,7 +35,12 @@ export function matches(recipe, category, query) {
   return normalize(query.trim()).split(/\s+/).every(term => words.includes(term));
 }
 
-export function duration(minutes) {
+export function totalDuration(recipe) {
+  return duration(recipe.total ?? recipe.preparacion + recipe.coccion, recipe.totalMax);
+}
+
+export function duration(minutes, max) {
+  if (max > minutes) return minutes + '–' + max + ' min';
   if (minutes < 60) return minutes + ' min';
   return Math.floor(minutes / 60) + ' h' + (minutes % 60 ? ' ' + minutes % 60 + ' min' : '');
 }
@@ -44,7 +49,10 @@ const decimal = new Intl.NumberFormat('es-ES', { maximumFractionDigits: 3 });
 export function quantity(item, people) {
   if (item.unidad === 'al gusto') return 'al gusto';
   const value = item.excepciones?.[people] ?? item.cantidad * (item.fijo ? 1 : people);
-  const fraction = { 250: '¼', 333: '⅓', 500: '½', 667: '⅔', 750: '¾' }[Math.round((value % 1) * 1000)];
+  if (item.cantidadMax != null) {
+    return decimal.format(value) + '–' + decimal.format(item.cantidadMax * people) + ' ' + units[item.unidad];
+  }
+  const fraction = { 125: '⅛', 250: '¼', 333: '⅓', 375: '⅜', 500: '½', 667: '⅔', 750: '¾' }[Math.round((value % 1) * 1000)];
   const countable = item.unidad !== units[item.unidad];
   const amount = countable && fraction
     ? (value >= 1 ? Math.floor(value) + ' ' : '') + fraction

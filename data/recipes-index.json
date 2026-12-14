@@ -1,1 +1,305 @@
-[]
+[
+  {
+    "id": "bowl-pollo-verduras-aguacate",
+    "slug": "bowl-pollo-verduras-aguacate",
+    "nombre": "Bowl de pollo, verduras y aguacate con salsa de yogur",
+    "categorias": [
+      "Segundo plato"
+    ],
+    "imagen": null,
+    "preparacion": 10,
+    "coccion": 15,
+    "total": 20,
+    "totalMax": 25,
+    "dificultad": "Fácil",
+    "etiquetas": [
+      "pollo",
+      "arroz",
+      "verduras",
+      "aguacate",
+      "plato único",
+      "cena"
+    ],
+    "fecha": "2026-12-14",
+    "ingredientes": [
+      "Pechuga de pollo cruda, sin piel ni hueso",
+      "Arroz cocido",
+      "Calabacín (aprox. medio pequeño por persona)",
+      "Pimiento rojo (aprox. medio pequeño por persona)",
+      "Tomates cherry (unos 6 por persona)",
+      "Aguacate sin piel ni hueso (aprox. medio por persona)",
+      "Aceite de oliva virgen extra (aprox. 1 cucharadita por persona)",
+      "Pimentón dulce",
+      "Ajo en polvo",
+      "Sal y pimienta negra",
+      "Yogur griego natural sin azúcar (medio envase de 125 g por persona)",
+      "Zumo de limón (aprox. 1 cucharada por persona)",
+      "Ajo en polvo",
+      "Sal y pimienta"
+    ]
+  },
+  {
+    "id": "burrata-tomates-cherry-pistachos",
+    "slug": "burrata-tomates-cherry-pistachos",
+    "nombre": "Burrata con tomates cherry, albahaca y pistachos",
+    "categorias": [
+      "Primer plato"
+    ],
+    "imagen": null,
+    "preparacion": 10,
+    "coccion": 0,
+    "total": 10,
+    "dificultad": "Fácil",
+    "etiquetas": [
+      "ensalada",
+      "burrata",
+      "tomates",
+      "entrante",
+      "sin horno"
+    ],
+    "fecha": "2026-12-14",
+    "ingredientes": [
+      "Burrata escurrida (media pieza de 125 g por persona como entrante)",
+      "Tomates cherry",
+      "Pistachos pelados, preferiblemente sin sal",
+      "Aceite de oliva virgen extra",
+      "Albahaca fresca",
+      "Sal y pimienta negra"
+    ]
+  },
+  {
+    "id": "champinones-rellenos-espinacas-queso",
+    "slug": "champinones-rellenos-espinacas-queso",
+    "nombre": "Champiñones gratinados rellenos de espinacas y queso",
+    "categorias": [
+      "Segundo plato"
+    ],
+    "imagen": null,
+    "preparacion": 10,
+    "coccion": 20,
+    "total": 30,
+    "totalMax": 35,
+    "dificultad": "Fácil",
+    "etiquetas": [
+      "champiñones",
+      "espinacas",
+      "queso",
+      "horno",
+      "vegetariano si los quesos son aptos"
+    ],
+    "fecha": "2026-12-14",
+    "ingredientes": [
+      "Champiñones grandes o portobellos (el número depende del tamaño)",
+      "Espinacas frescas",
+      "Queso cottage o requesón (cálculo con cottage al 2 % de grasa)",
+      "Mozzarella rallada",
+      "Ajo (unos 3 g por diente)",
+      "Pan integral de semillas (aprox. 2 rebanadas por persona)",
+      "Aceite de oliva virgen extra",
+      "Orégano seco",
+      "Sal y pimienta"
+    ]
+  },
+  {
+    "id": "crema-calabaza-zanahoria-puerro",
+    "slug": "crema-calabaza-zanahoria-puerro",
+    "nombre": "Crema de calabaza, zanahoria y puerro",
+    "categorias": [
+      "Primer plato"
+    ],
+    "imagen": null,
+    "preparacion": 10,
+    "coccion": 25,
+    "total": 35,
+    "dificultad": "Fácil",
+    "etiquetas": [
+      "verduras",
+      "crema",
+      "sopa",
+      "sin nata"
+    ],
+    "fecha": "2026-12-14",
+    "ingredientes": [
+      "Calabaza pelada y sin semillas",
+      "Zanahoria pelada",
+      "Puerro limpio, parte blanca y verde clara",
+      "Caldo de verduras",
+      "Aceite de oliva virgen extra (aprox. ¾ de cucharadita por persona)",
+      "Agua adicional, si es necesaria",
+      "Sal y pimienta",
+      "Yogur natural para decorar (opcional, fuera del cálculo nutricional)"
+    ]
+  },
+  {
+    "id": "esparragos-huevos-parmesano-patatas",
+    "slug": "esparragos-huevos-parmesano-patatas",
+    "nombre": "Espárragos verdes con huevos, parmesano y patatas crujientes",
+    "categorias": [
+      "Segundo plato"
+    ],
+    "imagen": null,
+    "preparacion": 10,
+    "coccion": 15,
+    "total": 25,
+    "totalMax": 30,
+    "dificultad": "Fácil",
+    "etiquetas": [
+      "espárragos",
+      "huevo",
+      "patatas",
+      "parmesano",
+      "cena"
+    ],
+    "fecha": "2026-12-14",
+    "ingredientes": [
+      "Espárragos verdes limpios, sin el extremo leñoso",
+      "Huevos medianos (unos 50 g sin cáscara por huevo)",
+      "Patatas",
+      "Queso parmesano",
+      "Ajo (unos 3 g por diente)",
+      "Aceite de oliva virgen extra para las patatas",
+      "Aceite de oliva virgen extra para los espárragos",
+      "Aceite de oliva virgen extra para los huevos",
+      "Sal y pimienta negra"
+    ]
+  },
+  {
+    "id": "hamburguesa-pollo-aguacate-cebolla",
+    "slug": "hamburguesa-pollo-aguacate-cebolla",
+    "nombre": "Hamburguesa de pollo con aguacate, cebolla y salsa de yogur",
+    "categorias": [
+      "Segundo plato"
+    ],
+    "imagen": null,
+    "preparacion": 10,
+    "coccion": 15,
+    "total": 25,
+    "totalMax": 30,
+    "dificultad": "Fácil",
+    "etiquetas": [
+      "hamburguesa",
+      "pollo",
+      "aguacate",
+      "pan integral",
+      "cena"
+    ],
+    "fecha": "2026-12-14",
+    "ingredientes": [
+      "Carne picada de pollo (puede sustituirse por pavo)",
+      "Pan integral de hamburguesa (aprox. 70 g por unidad)",
+      "Aguacate sin piel ni hueso (aprox. medio por persona)",
+      "Cebolla morada",
+      "Espinacas frescas",
+      "Tomate (unas 2 rodajas por persona)",
+      "Aceite de oliva virgen extra para la cebolla",
+      "Aceite de oliva virgen extra para la carne",
+      "Ajo en polvo",
+      "Pimentón dulce",
+      "Sal y pimienta",
+      "Yogur griego natural sin azúcar (aprox. 2 cucharadas por persona)",
+      "Zumo de limón (aprox. 2 cucharaditas por persona)",
+      "Ajo en polvo",
+      "Sal y pimienta"
+    ]
+  },
+  {
+    "id": "pollo-limon-patatas-verduras-horno",
+    "slug": "pollo-limon-patatas-verduras-horno",
+    "nombre": "Pollo al limón y hierbas aromáticas con patatas y verduras al horno",
+    "categorias": [
+      "Segundo plato"
+    ],
+    "imagen": null,
+    "preparacion": 10,
+    "coccion": 35,
+    "total": 45,
+    "totalMax": 55,
+    "dificultad": "Fácil",
+    "etiquetas": [
+      "pollo",
+      "horno",
+      "patatas",
+      "verduras",
+      "comida familiar"
+    ],
+    "fecha": "2026-12-14",
+    "ingredientes": [
+      "Patatas",
+      "Calabacín",
+      "Cebolla morada",
+      "Aceite de oliva virgen extra",
+      "Romero seco",
+      "Sal y pimienta",
+      "Pechuga de pollo sin piel ni hueso (una pieza o dos filetes gruesos por persona)",
+      "Zumo de limón",
+      "Ajo (unos 3 g por diente)",
+      "Aceite de oliva virgen extra",
+      "Tomillo seco",
+      "Pimentón dulce",
+      "Sal y pimienta"
+    ]
+  },
+  {
+    "id": "tostas-queso-cabra-cebolla-caramelizada",
+    "slug": "tostas-queso-cabra-cebolla-caramelizada",
+    "nombre": "Tostas de queso de cabra, cebolla caramelizada y nueces",
+    "categorias": [
+      "Primer plato",
+      "Almuerzo",
+      "Merienda"
+    ],
+    "imagen": null,
+    "preparacion": 5,
+    "coccion": 30,
+    "total": 35,
+    "totalMax": 45,
+    "dificultad": "Fácil",
+    "etiquetas": [
+      "tostas",
+      "aperitivo",
+      "queso de cabra",
+      "cebolla",
+      "nueces"
+    ],
+    "fecha": "2026-12-14",
+    "ingredientes": [
+      "Pan integral (2 rebanadas pequeñas por persona)",
+      "Queso de cabra en rulo",
+      "Cebolla blanca o morada",
+      "Nueces peladas",
+      "Aceite de oliva virgen extra",
+      "Sal",
+      "Agua, si hace falta"
+    ]
+  },
+  {
+    "id": "vasitos-yogur-frutos-rojos-chocolate",
+    "slug": "vasitos-yogur-frutos-rojos-chocolate",
+    "nombre": "Vasitos de yogur griego con frutos rojos y chocolate negro",
+    "categorias": [
+      "Postre",
+      "Merienda",
+      "Almuerzo"
+    ],
+    "imagen": null,
+    "preparacion": 5,
+    "coccion": 0,
+    "total": 5,
+    "totalMax": 10,
+    "dificultad": "Fácil",
+    "etiquetas": [
+      "yogur",
+      "frutos rojos",
+      "chocolate",
+      "rápido",
+      "sin horno"
+    ],
+    "fecha": "2026-12-14",
+    "ingredientes": [
+      "Yogur griego natural alto en proteína y sin azúcar añadido",
+      "Frutos rojos frescos (fresas, arándanos, frambuesas o mezcla)",
+      "Chocolate negro del 85 % de cacao",
+      "Canela (opcional)"
+    ]
+  }
+]

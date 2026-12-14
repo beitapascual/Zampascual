@@ -1,0 +1,187 @@
+{
+  "id": "bowl-pollo-verduras-aguacate",
+  "slug": "bowl-pollo-verduras-aguacate",
+  "nombre": "Bowl de pollo, verduras y aguacate con salsa de yogur",
+  "descripcion": "Un bol de arroz con pollo especiado, verduras salteadas, aguacate fresco y una salsa cremosa de yogur, limón y ajo.",
+  "categorias": [
+    "Segundo plato"
+  ],
+  "imagen": null,
+  "preparacion": 10,
+  "coccion": 15,
+  "total": 20,
+  "totalMax": 25,
+  "dificultad": "Fácil",
+  "comensales": 1,
+  "ingredientes": [
+    {
+      "grupo": "Base y salteado",
+      "items": [
+        {
+          "id": "pollo",
+          "nombre": "Pechuga de pollo cruda, sin piel ni hueso",
+          "cantidad": 150,
+          "unidad": "g"
+        },
+        {
+          "id": "arroz",
+          "nombre": "Arroz cocido",
+          "cantidad": 100,
+          "unidad": "g"
+        },
+        {
+          "id": "calabacin",
+          "nombre": "Calabacín (aprox. medio pequeño por persona)",
+          "cantidad": 100,
+          "unidad": "g"
+        },
+        {
+          "id": "pimiento",
+          "nombre": "Pimiento rojo (aprox. medio pequeño por persona)",
+          "cantidad": 75,
+          "unidad": "g"
+        },
+        {
+          "id": "tomates",
+          "nombre": "Tomates cherry (unos 6 por persona)",
+          "cantidad": 90,
+          "unidad": "g"
+        },
+        {
+          "id": "aguacate",
+          "nombre": "Aguacate sin piel ni hueso (aprox. medio por persona)",
+          "cantidad": 70,
+          "unidad": "g"
+        },
+        {
+          "id": "aceite",
+          "nombre": "Aceite de oliva virgen extra (aprox. 1 cucharadita por persona)",
+          "cantidad": 5,
+          "unidad": "g"
+        },
+        {
+          "id": "pimenton",
+          "nombre": "Pimentón dulce",
+          "cantidad": 0.5,
+          "unidad": "cucharadita"
+        },
+        {
+          "id": "ajo",
+          "nombre": "Ajo en polvo",
+          "cantidad": 0.25,
+          "unidad": "cucharadita"
+        },
+        {
+          "id": "sal",
+          "nombre": "Sal y pimienta negra",
+          "cantidad": null,
+          "unidad": "al gusto"
+        }
+      ]
+    },
+    {
+      "grupo": "Salsa",
+      "items": [
+        {
+          "id": "yogur",
+          "nombre": "Yogur griego natural sin azúcar (medio envase de 125 g por persona)",
+          "cantidad": 62.5,
+          "unidad": "g"
+        },
+        {
+          "id": "limon",
+          "nombre": "Zumo de limón (aprox. 1 cucharada por persona)",
+          "cantidad": 15,
+          "unidad": "ml"
+        },
+        {
+          "id": "ajo-salsa",
+          "nombre": "Ajo en polvo",
+          "cantidad": 0.125,
+          "unidad": "cucharadita"
+        },
+        {
+          "id": "sal-salsa",
+          "nombre": "Sal y pimienta",
+          "cantidad": null,
+          "unidad": "al gusto"
+        }
+      ]
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Organiza la cocina",
+      "texto": "Lávate las manos con agua y jabón, despeja la encimera y saca los ingredientes y utensilios. Si utilizas arroz seco, empieza por el paso siguiente. Si ya está cocido, resérvalo refrigerado hasta calentarlo."
+    },
+    {
+      "titulo": "Prepara el arroz si está crudo",
+      "texto": "Enjuágalo en un colador bajo el grifo. Pon agua en un cazo, usando la proporción que indique el envase (para arroz blanco de grano largo suele ser aproximadamente dos volúmenes de agua por uno de arroz, con el método de absorción). Cuando hierva, añade el arroz y una pizca de sal, baja el fuego, tapa y cocina a fuego suave el tiempo del paquete, normalmente 12–18 minutos. Apaga el fuego, déjalo reposar tapado 5 minutos y separa los granos con un tenedor. Si usas arroz ya cocido, omite este paso."
+    },
+    {
+      "titulo": "Lava y corta las verduras",
+      "texto": "Lava el calabacín, el pimiento y los tomates bajo agua corriente y sécalos. Retira los extremos del calabacín, sin necesidad de pelarlo, córtalo longitudinalmente y después en medias lunas de aproximadamente 5–7 mm. Abre el pimiento, retira el tallo, las semillas y las membranas blancas, y córtalo en dados de 1–2 cm. Corta los tomates cherry por la mitad."
+    },
+    {
+      "titulo": "Corta y adereza el pollo",
+      "texto": "En una tabla separada, corta la pechuga en dados de unos 2 cm, lo más iguales posible. Ponlos en un recipiente y añade el pimentón, el ajo en polvo, sal y pimienta. Remueve para repartir las especias. No laves el pollo crudo. Lávate las manos y limpia los utensilios y las superficies que hayan estado en contacto con él antes de manipular alimentos listos para comer."
+    },
+    {
+      "titulo": "Saltea el calabacín y el pimiento",
+      "texto": "Calienta una sartén amplia a fuego medio-alto (aprox. 7 de 9) durante 1 minuto. Añade el aceite y repártelo. Incorpora las verduras y cocina unos 5 minutos, removiendo cada minuto, hasta que empiecen a dorarse pero conserven algo de firmeza."
+    },
+    {
+      "titulo": "Cocina el pollo y los tomates",
+      "texto": "Aparta las verduras hacia los bordes, añade el pollo en una sola capa y deja que se dore 1–2 minutos antes de moverlo. Dale la vuelta, incorpora los tomates y cocina otros 5–7 minutos, removiendo de vez en cuando. Comprueba que el trozo más grueso alcanza 74 °C en el centro; si no, prolonga la cocción. Si la sartén está demasiado llena, trabaja en tandas. Baja el fuego si las especias empiezan a quemarse."
+    },
+    {
+      "titulo": "Haz la salsa",
+      "texto": "Lava el limón, córtalo y exprímelo retirando las semillas. Pon el yogur en un bol, añade el zumo, el ajo en polvo, sal y pimienta. Mezcla con una cuchara hasta que quede homogéneo. Prueba y ajusta la acidez o las especias. Si está demasiado espesa, añade un poco de agua."
+    },
+    {
+      "titulo": "Prepara el aguacate",
+      "texto": "Lávalo por fuera, córtalo longitudinalmente alrededor del hueso sobre la tabla y gira las mitades para separarlas. Utiliza una cuchara para retirar el hueso sin golpearlo con el cuchillo y otra para separar la pulpa de la piel. Corta la pulpa en láminas o dados."
+    },
+    {
+      "titulo": "Calienta la base",
+      "texto": "Si utilizas arroz cocido refrigerado, caliéntalo siguiendo el envase o en un recipiente tapado de forma no hermética, removiendo a mitad de tiempo, hasta que esté muy caliente por todo (74 °C si es una sobra). Sirve inmediatamente y evita recalentarlo repetidas veces."
+    },
+    {
+      "titulo": "Monta el bowl",
+      "texto": "Coloca el arroz en el fondo, reparte el salteado de pollo y verduras por encima y coloca el aguacate a un lado. Añade la salsa justo antes de comer y sirve."
+    }
+  ],
+  "nutricion": {
+    "energia": 590,
+    "proteinas": 46,
+    "hidratos": 40,
+    "grasas": 23,
+    "fibra": 9
+  },
+  "consejos": [
+    "Utensilios. Tabla para verduras, tabla para carne (o lavar y desinfectar la primera antes de reutilizarla), cuchillo, sartén amplia, espátula, bol pequeño, cuchara, recipiente apto para microondas y termómetro de cocina recomendado.",
+    "El tiempo total de 20–25 minutos supone que el arroz ya está cocido.",
+    "Si preparas el arroz desde cero, calcula aproximadamente 35 g de arroz seco por persona. El rendimiento depende del arroz.",
+    "Añade el aguacate fresco al servir."
+  ],
+  "conservacion": [
+    "Guarda por separado el arroz, el salteado, el aguacate y la salsa.",
+    "Refrigera el arroz rápidamente, idealmente en menos de una hora, y consúmelo en 24 horas; recalienta una sola vez.",
+    "El pollo y las verduras pueden conservarse refrigerados hasta 2 días si se enfriaron y guardaron correctamente."
+  ],
+  "sustituciones": [
+    "El yogur natural alto en proteína o con menos grasa puede sustituir al griego; cambiará la composición nutricional."
+  ],
+  "alergenos": [
+    "Leche. Revisar las etiquetas del arroz preparado y los condimentos."
+  ],
+  "etiquetas": [
+    "pollo",
+    "arroz",
+    "verduras",
+    "aguacate",
+    "plato único",
+    "cena"
+  ],
+  "fecha": "2026-12-14"
+}

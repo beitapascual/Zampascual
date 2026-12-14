@@ -1,0 +1,131 @@
+{
+  "id": "crema-calabaza-zanahoria-puerro",
+  "slug": "crema-calabaza-zanahoria-puerro",
+  "nombre": "Crema de calabaza, zanahoria y puerro",
+  "descripcion": "Crema suave y reconfortante de verduras, sin necesidad de nata.",
+  "categorias": [
+    "Primer plato"
+  ],
+  "imagen": null,
+  "preparacion": 10,
+  "coccion": 25,
+  "total": 35,
+  "dificultad": "Fácil",
+  "comensales": 1,
+  "ingredientes": [
+    {
+      "grupo": "",
+      "items": [
+        {
+          "id": "calabaza",
+          "nombre": "Calabaza pelada y sin semillas",
+          "cantidad": 150,
+          "unidad": "g"
+        },
+        {
+          "id": "zanahoria",
+          "nombre": "Zanahoria pelada",
+          "cantidad": 60,
+          "unidad": "g"
+        },
+        {
+          "id": "puerro",
+          "nombre": "Puerro limpio, parte blanca y verde clara",
+          "cantidad": 35,
+          "unidad": "g"
+        },
+        {
+          "id": "caldo",
+          "nombre": "Caldo de verduras",
+          "cantidad": 125,
+          "unidad": "ml"
+        },
+        {
+          "id": "aceite",
+          "nombre": "Aceite de oliva virgen extra (aprox. ¾ de cucharadita por persona)",
+          "cantidad": 3.5,
+          "unidad": "g"
+        },
+        {
+          "id": "agua",
+          "nombre": "Agua adicional, si es necesaria",
+          "cantidad": null,
+          "unidad": "al gusto"
+        },
+        {
+          "id": "sal",
+          "nombre": "Sal y pimienta",
+          "cantidad": null,
+          "unidad": "al gusto"
+        },
+        {
+          "id": "yogur",
+          "nombre": "Yogur natural para decorar (opcional, fuera del cálculo nutricional)",
+          "cantidad": 1,
+          "unidad": "cucharadita"
+        }
+      ]
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Prepara la calabaza",
+      "texto": "Si la has comprado entera, apóyala sobre una tabla estable, córtala con cuidado y retira las semillas y los filamentos con una cuchara. Quita la piel con un pelador resistente o cuchillo, apoyando la pieza sobre su cara plana. Si resulta difícil, compra calabaza ya pelada. Corta la pulpa en dados de unos 2 cm."
+    },
+    {
+      "titulo": "Prepara la zanahoria",
+      "texto": "Lávala, retira los extremos, pela la capa exterior y córtala en rodajas de 1 cm para que se ablande a la vez que la calabaza."
+    },
+    {
+      "titulo": "Limpia el puerro",
+      "texto": "Corta las raíces y la parte verde oscura. Abre longitudinalmente la parte que vas a usar y enjuaga entre las capas para retirar la tierra. Escurre y corta en rodajas finas."
+    },
+    {
+      "titulo": "Sofríe el puerro",
+      "texto": "Calienta el aceite en una olla de tamaño adecuado a fuego medio (5 de 9). Añade el puerro y una pizca de sal. Remueve y cocina durante 4–5 minutos, hasta que esté blando y ligeramente transparente, sin dejar que se queme."
+    },
+    {
+      "titulo": "Añade el resto de las verduras",
+      "texto": "Incorpora la calabaza y la zanahoria y remueve durante 1–2 minutos. Vierte el caldo. No hace falta que las verduras queden completamente sumergidas si cocinas con tapa; si la olla es muy ancha y el fondo apenas tiene líquido, añade un poco de agua o caldo."
+    },
+    {
+      "titulo": "Cuece las verduras",
+      "texto": "Sube el fuego hasta que aparezcan burbujas constantes. Baja a fuego medio-bajo (3–4 de 9), tapa dejando una pequeña abertura y cuenta 18–22 minutos desde ese momento. Remueve alguna vez y comprueba que no se queda sin líquido. Pincha un trozo de zanahoria y otro de calabaza con un tenedor: deben atravesarse sin resistencia. Si están duros, cocina 3–5 minutos más."
+    },
+    {
+      "titulo": "Tritura",
+      "texto": "Apaga el fuego y deja que deje de burbujear. Si hay mucho líquido, reserva parte en una taza. Introduce el cabezal de la batidora en la olla antes de encenderla y mantenlo sumergido para evitar salpicaduras. Tritura hasta que no queden grumos, añadiendo el caldo reservado o un poco de agua hasta obtener la textura deseada. No cierres una batidora de vaso herméticamente con líquido muy caliente; utiliza el método indicado por su fabricante."
+    },
+    {
+      "titulo": "Ajusta y sirve",
+      "texto": "Prueba la crema, añade sal y pimienta si hace falta y caliéntala suavemente si se ha enfriado. Sirve en un plato hondo. Puedes decorar con el yogur opcional."
+    }
+  ],
+  "nutricion": {
+    "energia": 120,
+    "proteinas": 3,
+    "hidratos": 18,
+    "grasas": 4,
+    "fibra": 3
+  },
+  "consejos": [
+    "Utensilios. Tabla, cuchillo, pelador, olla con tapa, cuchara de madera, batidora de mano y vaso medidor.",
+    "Para una crema más espesa, añade el líquido poco a poco al triturar; para una más ligera, añade caldo o agua."
+  ],
+  "conservacion": [
+    "Enfría y refrigera en un recipiente cerrado antes de 2 horas.",
+    "Consume en 2–3 días o congela en porciones hasta aproximadamente 3 meses por calidad.",
+    "Al recalentar, remueve bien."
+  ],
+  "alergenos": [
+    "Depende del caldo (puede contener apio, gluten u otros); leche si se usa yogur.",
+    "Revisa las etiquetas comerciales de los productos utilizados."
+  ],
+  "etiquetas": [
+    "verduras",
+    "crema",
+    "sopa",
+    "sin nata"
+  ],
+  "fecha": "2026-12-14"
+}

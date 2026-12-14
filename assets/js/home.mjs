@@ -1,5 +1,5 @@
 import { categories, site } from './config.mjs';
-import { duration, loadIndex, matches } from './model.mjs';
+import { totalDuration, loadIndex, matches } from './model.mjs';
 import { $, escape, layout, icon, photo, notice, loadError, favorites, favoriteButton, toggleFavorite } from './ui.mjs';
 
 const params = new URLSearchParams(location.search);
@@ -32,7 +32,7 @@ function card(recipe, saved) {
       <div class="card-info">
         <p class="categories">${escape(recipe.categorias.join(' · '))}</p>
         <h3>${escape(recipe.nombre)}</h3>
-        <p class="meta">${icon('clock')}${duration(recipe.preparacion + recipe.coccion)}
+        <p class="meta">${icon('clock')}${totalDuration(recipe)}
           ${icon('level')}${escape(recipe.dificultad)}</p>
       </div>
     </a>${favoriteButton(recipe, saved)}
